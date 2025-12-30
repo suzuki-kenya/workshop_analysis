@@ -661,3 +661,191 @@
 2025-12-30 19:20:53,243 - INFO - - 最適化音声: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\optimized_audio.wav
 2025-12-30 19:20:53,243 - INFO - - 文字起こしセグメント数: 653個
 2025-12-30 19:20:53,243 - INFO - - 出力ディレクトリ: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis
+2025-12-30 21:59:24,451 - INFO - ============================================================
+2025-12-30 21:59:24,459 - INFO - 高度な音声分析を開始
+2025-12-30 21:59:24,461 - INFO - ============================================================
+2025-12-30 21:59:24,462 - INFO - 入力ファイル数: 2
+2025-12-30 21:59:24,464 - INFO - 同期補正を開始: 2ファイル
+2025-12-30 21:59:24,464 - INFO - 読み込み中: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\オリジナル音声データ\1 (mp3cut.net).wav
+2025-12-30 21:59:26,916 - INFO - 読み込み中: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\オリジナル音声データ\2 (mp3cut.net).wav
+2025-12-30 21:59:27,573 - INFO - オフセット計算完了: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\オリジナル音声データ\2 (mp3cut.net).wav = -29.004秒
+2025-12-30 21:59:27,662 - INFO - 同期済みファイル保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\synchronized\synced_mic_01.wav
+2025-12-30 21:59:27,754 - INFO - 同期済みファイル保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\synchronized\synced_mic_02.wav
+2025-12-30 21:59:27,754 - INFO - 話者活動分析を開始...
+2025-12-30 21:59:27,881 - INFO - 話者活動分析完了: 0.13秒
+2025-12-30 21:59:27,882 - INFO - ============================================================
+2025-12-30 21:59:27,882 - INFO - 話者活動分析結果:
+2025-12-30 21:59:27,882 - INFO - 総セグメント数: 752
+2025-12-30 21:59:27,883 - INFO - マイク 1: 260セグメント (34.6%)
+2025-12-30 21:59:27,883 - INFO - マイク 2: 492セグメント (65.4%)
+2025-12-30 21:59:27,883 - INFO - ============================================================
+2025-12-30 21:59:27,891 - INFO - 話者活動分析結果を保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\activity_analysis.json
+2025-12-30 21:59:27,905 - INFO - 話者活動分析結果（CSV）を保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\activity_analysis.csv
+2025-12-30 21:59:27,906 - INFO - 最適化された音声を生成中...
+2025-12-30 21:59:28,133 - INFO - 最適化音声保存完了: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\optimized_audio.wav (0.23秒)
+2025-12-30 21:59:28,142 - INFO - ============================================================
+2025-12-30 21:59:28,142 - INFO - 文字起こし処理を開始
+2025-12-30 21:59:28,143 - INFO - ============================================================
+2025-12-30 21:59:28,143 - INFO - 文字起こしを開始: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\optimized_audio.wav
+2025-12-30 21:59:28,156 - INFO - 音声ファイルの長さ: 752.2秒 (12.5分)
+2025-12-30 21:59:28,193 - INFO - Whisper を使用するデバイス: cpu
+2025-12-30 21:59:28,194 - INFO - Whisper モデルを読み込み中: base.en
+2025-12-30 21:59:29,226 - INFO - 音声ファイルを読み込み中...
+2025-12-30 21:59:29,269 - INFO - Whisper で文字起こし実行中...
+2025-12-30 22:02:11,418 - INFO - ✓ 文字起こし完了: 163.27秒、セグメント数: 320
+2025-12-30 22:02:11,431 - INFO - 文字起こし結果を保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\transcription.json
+2025-12-30 22:02:11,435 - INFO - SRTファイル保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\transcription.srt
+2025-12-30 22:02:11,441 - INFO - CSVファイル保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\transcription.csv
+2025-12-30 22:02:11,910 - INFO - Excelファイル保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\transcription.xlsx
+2025-12-30 22:02:11,910 - INFO - ============================================================
+2025-12-30 22:02:11,911 - INFO - 分析完了: 167.45秒
+2025-12-30 22:02:11,911 - INFO - ============================================================
+2025-12-30 22:02:11,911 - INFO - 
+分析結果サマリー:
+2025-12-30 22:02:11,911 - INFO - - 同期済みファイル: 2個
+2025-12-30 22:02:11,911 - INFO - - 分析セグメント数: 752個
+2025-12-30 22:02:11,912 - INFO - - 最適化音声: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\optimized_audio.wav
+2025-12-30 22:02:11,912 - INFO - - 文字起こしセグメント数: 320個
+2025-12-30 22:02:11,913 - INFO - - 出力ディレクトリ: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis
+2025-12-30 22:04:48,431 - INFO - ============================================================
+2025-12-30 22:04:48,432 - INFO - 高度な音声分析を開始
+2025-12-30 22:04:48,432 - INFO - ============================================================
+2025-12-30 22:04:48,433 - INFO - 入力ファイル数: 2
+2025-12-30 22:04:48,434 - INFO - 同期補正を開始: 2ファイル
+2025-12-30 22:04:48,434 - INFO - 読み込み中: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\オリジナル音声データ\3 (mp3cut.net).wav
+2025-12-30 22:04:50,391 - INFO - 読み込み中: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\オリジナル音声データ\4 (mp3cut.net).wav
+2025-12-30 22:04:51,056 - INFO - オフセット計算完了: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\オリジナル音声データ\4 (mp3cut.net).wav = -2.014秒
+2025-12-30 22:04:51,148 - INFO - 同期済みファイル保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\synchronized\synced_mic_01.wav
+2025-12-30 22:04:51,231 - INFO - 同期済みファイル保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\synchronized\synced_mic_02.wav
+2025-12-30 22:04:51,231 - INFO - 話者活動分析を開始...
+2025-12-30 22:04:51,378 - INFO - 話者活動分析完了: 0.15秒
+2025-12-30 22:04:51,378 - INFO - ============================================================
+2025-12-30 22:04:51,378 - INFO - 話者活動分析結果:
+2025-12-30 22:04:51,379 - INFO - 総セグメント数: 810
+2025-12-30 22:04:51,379 - INFO - マイク 1: 55セグメント (6.8%)
+2025-12-30 22:04:51,379 - INFO - マイク 2: 755セグメント (93.2%)
+2025-12-30 22:04:51,379 - INFO - ============================================================
+2025-12-30 22:04:51,391 - INFO - 話者活動分析結果を保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\activity_analysis.json
+2025-12-30 22:04:51,399 - INFO - 話者活動分析結果（CSV）を保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\activity_analysis.csv
+2025-12-30 22:04:51,399 - INFO - 最適化された音声を生成中...
+2025-12-30 22:04:51,596 - INFO - 最適化音声保存完了: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\optimized_audio.wav (0.20秒)
+2025-12-30 22:04:51,604 - INFO - ============================================================
+2025-12-30 22:04:51,604 - INFO - 文字起こし処理を開始
+2025-12-30 22:04:51,604 - INFO - ============================================================
+2025-12-30 22:04:51,605 - INFO - 文字起こしを開始: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\optimized_audio.wav
+2025-12-30 22:04:51,617 - INFO - 音声ファイルの長さ: 810.6秒 (13.5分)
+2025-12-30 22:04:51,639 - INFO - Whisper を使用するデバイス: cpu
+2025-12-30 22:04:51,639 - INFO - Whisper モデルを読み込み中: base.en
+2025-12-30 22:04:52,545 - INFO - 音声ファイルを読み込み中...
+2025-12-30 22:04:52,592 - INFO - Whisper で文字起こし実行中...
+2025-12-30 22:06:41,437 - INFO - ✓ 文字起こし完了: 109.83秒、セグメント数: 362
+2025-12-30 22:06:41,447 - INFO - 文字起こし結果を保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\transcription.json
+2025-12-30 22:06:41,451 - INFO - SRTファイル保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\transcription.srt
+2025-12-30 22:06:41,456 - INFO - CSVファイル保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\transcription.csv
+2025-12-30 22:06:41,918 - INFO - Excelファイル保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\transcription.xlsx
+2025-12-30 22:06:41,919 - INFO - ============================================================
+2025-12-30 22:06:41,919 - INFO - 分析完了: 113.49秒
+2025-12-30 22:06:41,919 - INFO - ============================================================
+2025-12-30 22:06:41,919 - INFO - 
+分析結果サマリー:
+2025-12-30 22:06:41,920 - INFO - - 同期済みファイル: 2個
+2025-12-30 22:06:41,920 - INFO - - 分析セグメント数: 810個
+2025-12-30 22:06:41,920 - INFO - - 最適化音声: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\optimized_audio.wav
+2025-12-30 22:06:41,920 - INFO - - 文字起こしセグメント数: 362個
+2025-12-30 22:06:41,920 - INFO - - 出力ディレクトリ: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis
+2025-12-30 22:07:06,838 - INFO - ============================================================
+2025-12-30 22:07:06,838 - INFO - 高度な音声分析を開始
+2025-12-30 22:07:06,838 - INFO - ============================================================
+2025-12-30 22:07:06,839 - INFO - 入力ファイル数: 2
+2025-12-30 22:07:06,839 - INFO - 同期補正を開始: 2ファイル
+2025-12-30 22:07:06,839 - INFO - 読み込み中: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\オリジナル音声データ\10 (mp3cut.net).wav
+2025-12-30 22:07:08,678 - INFO - 読み込み中: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\オリジナル音声データ\9 (mp3cut.net).wav
+2025-12-30 22:07:09,251 - INFO - オフセット計算完了: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\オリジナル音声データ\9 (mp3cut.net).wav = -0.007秒
+2025-12-30 22:07:09,361 - INFO - 同期済みファイル保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\synchronized\synced_mic_01.wav
+2025-12-30 22:07:09,431 - INFO - 同期済みファイル保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\synchronized\synced_mic_02.wav
+2025-12-30 22:07:09,432 - INFO - 話者活動分析を開始...
+2025-12-30 22:07:09,607 - INFO - 話者活動分析完了: 0.18秒
+2025-12-30 22:07:09,608 - INFO - ============================================================
+2025-12-30 22:07:09,608 - INFO - 話者活動分析結果:
+2025-12-30 22:07:09,608 - INFO - 総セグメント数: 870
+2025-12-30 22:07:09,608 - INFO - マイク 1: 606セグメント (69.7%)
+2025-12-30 22:07:09,608 - INFO - マイク 2: 264セグメント (30.3%)
+2025-12-30 22:07:09,609 - INFO - ============================================================
+2025-12-30 22:07:09,618 - INFO - 話者活動分析結果を保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\activity_analysis.json
+2025-12-30 22:07:09,625 - INFO - 話者活動分析結果（CSV）を保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\activity_analysis.csv
+2025-12-30 22:07:09,626 - INFO - 最適化された音声を生成中...
+2025-12-30 22:07:09,846 - INFO - 最適化音声保存完了: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\optimized_audio.wav (0.22秒)
+2025-12-30 22:07:09,854 - INFO - ============================================================
+2025-12-30 22:07:09,855 - INFO - 文字起こし処理を開始
+2025-12-30 22:07:09,855 - INFO - ============================================================
+2025-12-30 22:07:09,855 - INFO - 文字起こしを開始: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\optimized_audio.wav
+2025-12-30 22:07:09,875 - INFO - 音声ファイルの長さ: 870.4秒 (14.5分)
+2025-12-30 22:07:09,896 - INFO - Whisper を使用するデバイス: cpu
+2025-12-30 22:07:09,896 - INFO - Whisper モデルを読み込み中: base.en
+2025-12-30 22:07:10,693 - INFO - 音声ファイルを読み込み中...
+2025-12-30 22:07:10,751 - INFO - Whisper で文字起こし実行中...
+2025-12-30 22:09:22,762 - INFO - ✓ 文字起こし完了: 132.91秒、セグメント数: 332
+2025-12-30 22:09:22,775 - INFO - 文字起こし結果を保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\transcription.json
+2025-12-30 22:09:22,779 - INFO - SRTファイル保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\transcription.srt
+2025-12-30 22:09:22,785 - INFO - CSVファイル保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\transcription.csv
+2025-12-30 22:09:23,225 - INFO - Excelファイル保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\transcription.xlsx
+2025-12-30 22:09:23,225 - INFO - ============================================================
+2025-12-30 22:09:23,225 - INFO - 分析完了: 136.39秒
+2025-12-30 22:09:23,225 - INFO - ============================================================
+2025-12-30 22:09:23,225 - INFO - 
+分析結果サマリー:
+2025-12-30 22:09:23,225 - INFO - - 同期済みファイル: 2個
+2025-12-30 22:09:23,226 - INFO - - 分析セグメント数: 870個
+2025-12-30 22:09:23,226 - INFO - - 最適化音声: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\optimized_audio.wav
+2025-12-30 22:09:23,226 - INFO - - 文字起こしセグメント数: 332個
+2025-12-30 22:09:23,226 - INFO - - 出力ディレクトリ: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis
+2025-12-30 22:11:04,542 - INFO - ============================================================
+2025-12-30 22:11:04,542 - INFO - 高度な音声分析を開始
+2025-12-30 22:11:04,543 - INFO - ============================================================
+2025-12-30 22:11:04,545 - INFO - 入力ファイル数: 1
+2025-12-30 22:11:04,547 - INFO - 同期補正を開始: 1ファイル
+2025-12-30 22:11:04,547 - INFO - 読み込み中: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\オリジナル音声データ\7(大山さん) (mp3cut.net).wav
+2025-12-30 22:11:06,796 - WARNING - 同期補正には最低2ファイル必要です。オフセット0として処理します。
+2025-12-30 22:14:26,464 - INFO - ============================================================
+2025-12-30 22:14:26,465 - INFO - 高度な音声分析を開始
+2025-12-30 22:14:26,465 - INFO - ============================================================
+2025-12-30 22:14:26,466 - INFO - 入力ファイル数: 1
+2025-12-30 22:14:26,466 - INFO - 同期補正を開始: 1ファイル
+2025-12-30 22:14:26,466 - INFO - 読み込み中: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\オリジナル音声データ\7(大山さん) (mp3cut.net).wav
+2025-12-30 22:14:28,148 - INFO - 1ファイルのみのため、同期補正をスキップします。
+2025-12-30 22:14:28,235 - INFO - 同期済みファイル保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\synchronized\synced_mic_01.wav
+2025-12-30 22:14:28,236 - INFO - 話者活動分析を開始...
+2025-12-30 22:14:28,305 - INFO - 話者活動分析完了: 0.07秒
+2025-12-30 22:14:28,306 - INFO - ============================================================
+2025-12-30 22:14:28,307 - INFO - 話者活動分析結果:
+2025-12-30 22:14:28,307 - INFO - 総セグメント数: 690
+2025-12-30 22:14:28,308 - INFO - マイク 1: 690セグメント (100.0%)
+2025-12-30 22:14:28,308 - INFO - ============================================================
+2025-12-30 22:14:28,317 - INFO - 話者活動分析結果を保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\activity_analysis.json
+2025-12-30 22:14:28,323 - INFO - 話者活動分析結果（CSV）を保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\activity_analysis.csv
+2025-12-30 22:14:28,325 - INFO - 最適化された音声を生成中...
+2025-12-30 22:14:28,496 - INFO - 最適化音声保存完了: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\optimized_audio.wav (0.17秒)
+2025-12-30 22:14:28,506 - INFO - ============================================================
+2025-12-30 22:14:28,507 - INFO - 文字起こし処理を開始
+2025-12-30 22:14:28,507 - INFO - ============================================================
+2025-12-30 22:14:28,507 - INFO - 文字起こしを開始: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\optimized_audio.wav
+2025-12-30 22:14:28,519 - INFO - 音声ファイルの長さ: 690.8秒 (11.5分)
+2025-12-30 22:14:28,541 - INFO - Whisper を使用するデバイス: cpu
+2025-12-30 22:14:28,541 - INFO - Whisper モデルを読み込み中: base.en
+2025-12-30 22:14:29,353 - INFO - 音声ファイルを読み込み中...
+2025-12-30 22:14:29,389 - INFO - Whisper で文字起こし実行中...
+2025-12-30 22:15:51,839 - INFO - ✓ 文字起こし完了: 83.33秒、セグメント数: 281
+2025-12-30 22:15:51,849 - INFO - 文字起こし結果を保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\transcription.json
+2025-12-30 22:15:51,855 - INFO - SRTファイル保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\transcription.srt
+2025-12-30 22:15:51,860 - INFO - CSVファイル保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\transcription.csv
+2025-12-30 22:15:52,207 - INFO - Excelファイル保存: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\transcription.xlsx
+2025-12-30 22:15:52,207 - INFO - ============================================================
+2025-12-30 22:15:52,208 - INFO - 分析完了: 85.74秒
+2025-12-30 22:15:52,208 - INFO - ============================================================
+2025-12-30 22:15:52,208 - INFO - 
+分析結果サマリー:
+2025-12-30 22:15:52,208 - INFO - - 同期済みファイル: 1個
+2025-12-30 22:15:52,208 - INFO - - 分析セグメント数: 690個
+2025-12-30 22:15:52,208 - INFO - - 最適化音声: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis\optimized_audio.wav
+2025-12-30 22:15:52,208 - INFO - - 文字起こしセグメント数: 281個
+2025-12-30 22:15:52,209 - INFO - - 出力ディレクトリ: C:\Users\kesuz\OneDrive\ドキュメント\GitHub\workshop_analysis\output\analysis

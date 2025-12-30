@@ -65,8 +65,11 @@ class AdvancedAudioProcessor:
                 continue
         
         if len(loaded_audios) < 2:
-            logger.warning("同期補正には最低2ファイル必要です。オフセット0として処理します。")
-            return [(path, 0.0, audio, sr) for path, audio, sr in loaded_audios]
+            if len(loaded_audios) == 1:
+                logger.info("1ファイルのみのため、同期補正をスキップします。")
+            else:
+                logger.warning("音声ファイルが見つかりませんでした。")
+            return [(path, 0.0, audio, sr) for path, audio, sr in loaded_audios], [0.0] * len(loaded_audios)
         
         # 最初のファイルを基準とする
         ref_path, ref_audio, ref_sr = loaded_audios[0]
@@ -238,6 +241,17 @@ class AdvancedAudioProcessor:
                         dominant_mic = activity_seg['dominant_mic'] + 1  # 1ベースのインデックス
                         break
                 
+                # 見つからない場合は、最も近いセグメントを探す（1ファイルの場合のフォールバック）
+                if dominant_mic is None and activity_map.get('segments'):
+                    # 最も近いセグメントを探す
+                    closest_seg = min(activity_map['segments'], 
+                                     key=lambda x: abs(x['start'] - seg_start))
+                    dominant_mic = closest_seg['dominant_mic'] + 1  # 1ベースのインデックス
+                
+                # それでも見つからない場合（1ファイルの場合、常にMic 1）
+                if dominant_mic is None:
+                    dominant_mic = 1
+                
                 # dominant_micに基づいて話者名を設定
                 if dominant_mic is not None:
                     speaker_name = f"Speaker {dominant_mic} (Mic {dominant_mic})"
@@ -392,6 +406,7 @@ class AdvancedAudioProcessor:
         audio_file_paths = [str(sync_dir / f"synced_mic_{i:02d}.wav") 
                            for i in range(1, len(synced_results) + 1)]
         
+        # 1ファイルの場合でも正常に動作する
         activity_map = self.analyze_speaker_activity(audio_file_paths, sync_offsets)
         
         # 分析結果を保存
