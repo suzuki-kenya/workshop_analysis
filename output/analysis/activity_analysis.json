@@ -1,0 +1,5768 @@
+{
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "dominant_mic": 0,
+      "energy": 0.013352468609809875
+    },
+    {
+      "start": 1.0,
+      "end": 2.0,
+      "dominant_mic": 0,
+      "energy": 0.015236914157867432
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "dominant_mic": 1,
+      "energy": 0.012966286391019821
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "dominant_mic": 0,
+      "energy": 0.036761824041604996
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "dominant_mic": 0,
+      "energy": 0.04829007759690285
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "dominant_mic": 0,
+      "energy": 0.03559817746281624
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "dominant_mic": 0,
+      "energy": 0.026842204853892326
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "dominant_mic": 0,
+      "energy": 0.044580984860658646
+    },
+    {
+      "start": 8.0,
+      "end": 9.0,
+      "dominant_mic": 0,
+      "energy": 0.040720704942941666
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "dominant_mic": 0,
+      "energy": 0.022563360631465912
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "dominant_mic": 0,
+      "energy": 0.009477375075221062
+    },
+    {
+      "start": 11.0,
+      "end": 12.0,
+      "dominant_mic": 1,
+      "energy": 0.010673442855477333
+    },
+    {
+      "start": 12.0,
+      "end": 13.0,
+      "dominant_mic": 0,
+      "energy": 0.022030148655176163
+    },
+    {
+      "start": 13.0,
+      "end": 14.0,
+      "dominant_mic": 0,
+      "energy": 0.028474481776356697
+    },
+    {
+      "start": 14.0,
+      "end": 15.0,
+      "dominant_mic": 0,
+      "energy": 0.028468122705817223
+    },
+    {
+      "start": 15.0,
+      "end": 16.0,
+      "dominant_mic": 0,
+      "energy": 0.009052128531038761
+    },
+    {
+      "start": 16.0,
+      "end": 17.0,
+      "dominant_mic": 1,
+      "energy": 0.010688729584217072
+    },
+    {
+      "start": 17.0,
+      "end": 18.0,
+      "dominant_mic": 0,
+      "energy": 0.003021646523848176
+    },
+    {
+      "start": 18.0,
+      "end": 19.0,
+      "dominant_mic": 1,
+      "energy": 0.003256632713600993
+    },
+    {
+      "start": 19.0,
+      "end": 20.0,
+      "dominant_mic": 1,
+      "energy": 0.0041163330897688866
+    },
+    {
+      "start": 20.0,
+      "end": 21.0,
+      "dominant_mic": 0,
+      "energy": 0.004951141308993101
+    },
+    {
+      "start": 21.0,
+      "end": 22.0,
+      "dominant_mic": 0,
+      "energy": 0.020047562196850777
+    },
+    {
+      "start": 22.0,
+      "end": 23.0,
+      "dominant_mic": 0,
+      "energy": 0.015750408172607422
+    },
+    {
+      "start": 23.0,
+      "end": 24.0,
+      "dominant_mic": 0,
+      "energy": 0.014256231486797333
+    },
+    {
+      "start": 24.0,
+      "end": 25.0,
+      "dominant_mic": 0,
+      "energy": 0.013552880845963955
+    },
+    {
+      "start": 25.0,
+      "end": 26.0,
+      "dominant_mic": 0,
+      "energy": 0.01880243420600891
+    },
+    {
+      "start": 26.0,
+      "end": 27.0,
+      "dominant_mic": 0,
+      "energy": 0.04494836926460266
+    },
+    {
+      "start": 27.0,
+      "end": 28.0,
+      "dominant_mic": 0,
+      "energy": 0.010818849317729473
+    },
+    {
+      "start": 28.0,
+      "end": 29.0,
+      "dominant_mic": 1,
+      "energy": 0.008017849177122116
+    },
+    {
+      "start": 29.0,
+      "end": 30.0,
+      "dominant_mic": 0,
+      "energy": 0.03897196054458618
+    },
+    {
+      "start": 30.0,
+      "end": 31.0,
+      "dominant_mic": 0,
+      "energy": 0.023940887302160263
+    },
+    {
+      "start": 31.0,
+      "end": 32.0,
+      "dominant_mic": 0,
+      "energy": 0.027415085583925247
+    },
+    {
+      "start": 32.0,
+      "end": 33.0,
+      "dominant_mic": 0,
+      "energy": 0.01825377531349659
+    },
+    {
+      "start": 33.0,
+      "end": 34.0,
+      "dominant_mic": 0,
+      "energy": 0.05655808001756668
+    },
+    {
+      "start": 34.0,
+      "end": 35.0,
+      "dominant_mic": 0,
+      "energy": 0.05375361070036888
+    },
+    {
+      "start": 35.0,
+      "end": 36.0,
+      "dominant_mic": 0,
+      "energy": 0.05906810238957405
+    },
+    {
+      "start": 36.0,
+      "end": 37.0,
+      "dominant_mic": 0,
+      "energy": 0.0492832288146019
+    },
+    {
+      "start": 37.0,
+      "end": 38.0,
+      "dominant_mic": 0,
+      "energy": 0.025459658354520798
+    },
+    {
+      "start": 38.0,
+      "end": 39.0,
+      "dominant_mic": 0,
+      "energy": 0.0380471833050251
+    },
+    {
+      "start": 39.0,
+      "end": 40.0,
+      "dominant_mic": 0,
+      "energy": 0.07164258509874344
+    },
+    {
+      "start": 40.0,
+      "end": 41.0,
+      "dominant_mic": 0,
+      "energy": 0.08600182086229324
+    },
+    {
+      "start": 41.0,
+      "end": 42.0,
+      "dominant_mic": 0,
+      "energy": 0.046058010309934616
+    },
+    {
+      "start": 42.0,
+      "end": 43.0,
+      "dominant_mic": 1,
+      "energy": 0.030846454203128815
+    },
+    {
+      "start": 43.0,
+      "end": 44.0,
+      "dominant_mic": 1,
+      "energy": 0.014527776278555393
+    },
+    {
+      "start": 44.0,
+      "end": 45.0,
+      "dominant_mic": 0,
+      "energy": 0.018512560054659843
+    },
+    {
+      "start": 45.0,
+      "end": 46.0,
+      "dominant_mic": 0,
+      "energy": 0.019640302285552025
+    },
+    {
+      "start": 46.0,
+      "end": 47.0,
+      "dominant_mic": 0,
+      "energy": 0.005083444993942976
+    },
+    {
+      "start": 47.0,
+      "end": 48.0,
+      "dominant_mic": 0,
+      "energy": 0.015420601703226566
+    },
+    {
+      "start": 48.0,
+      "end": 49.0,
+      "dominant_mic": 0,
+      "energy": 0.027659812942147255
+    },
+    {
+      "start": 49.0,
+      "end": 50.0,
+      "dominant_mic": 0,
+      "energy": 0.03042076900601387
+    },
+    {
+      "start": 50.0,
+      "end": 51.0,
+      "dominant_mic": 0,
+      "energy": 0.012526948936283588
+    },
+    {
+      "start": 51.0,
+      "end": 52.0,
+      "dominant_mic": 0,
+      "energy": 0.014703401364386082
+    },
+    {
+      "start": 52.0,
+      "end": 53.0,
+      "dominant_mic": 0,
+      "energy": 0.017027007415890694
+    },
+    {
+      "start": 53.0,
+      "end": 54.0,
+      "dominant_mic": 1,
+      "energy": 0.007754556834697723
+    },
+    {
+      "start": 54.0,
+      "end": 55.0,
+      "dominant_mic": 0,
+      "energy": 0.019166091457009315
+    },
+    {
+      "start": 55.0,
+      "end": 56.0,
+      "dominant_mic": 0,
+      "energy": 0.01780070550739765
+    },
+    {
+      "start": 56.0,
+      "end": 57.0,
+      "dominant_mic": 0,
+      "energy": 0.00891879852861166
+    },
+    {
+      "start": 57.0,
+      "end": 58.0,
+      "dominant_mic": 1,
+      "energy": 0.04877631366252899
+    },
+    {
+      "start": 58.0,
+      "end": 59.0,
+      "dominant_mic": 1,
+      "energy": 0.02341228350996971
+    },
+    {
+      "start": 59.0,
+      "end": 60.0,
+      "dominant_mic": 0,
+      "energy": 0.012682455591857433
+    },
+    {
+      "start": 60.0,
+      "end": 61.0,
+      "dominant_mic": 0,
+      "energy": 0.012395287863910198
+    },
+    {
+      "start": 61.0,
+      "end": 62.0,
+      "dominant_mic": 1,
+      "energy": 0.03329182788729668
+    },
+    {
+      "start": 62.0,
+      "end": 63.0,
+      "dominant_mic": 1,
+      "energy": 0.01752261444926262
+    },
+    {
+      "start": 63.0,
+      "end": 64.0,
+      "dominant_mic": 1,
+      "energy": 0.02228405326604843
+    },
+    {
+      "start": 64.0,
+      "end": 65.0,
+      "dominant_mic": 1,
+      "energy": 0.05856955796480179
+    },
+    {
+      "start": 65.0,
+      "end": 66.0,
+      "dominant_mic": 1,
+      "energy": 0.04317891225218773
+    },
+    {
+      "start": 66.0,
+      "end": 67.0,
+      "dominant_mic": 1,
+      "energy": 0.025388028472661972
+    },
+    {
+      "start": 67.0,
+      "end": 68.0,
+      "dominant_mic": 1,
+      "energy": 0.025545228272676468
+    },
+    {
+      "start": 68.0,
+      "end": 69.0,
+      "dominant_mic": 1,
+      "energy": 0.01743507571518421
+    },
+    {
+      "start": 69.0,
+      "end": 70.0,
+      "dominant_mic": 0,
+      "energy": 0.024624355137348175
+    },
+    {
+      "start": 70.0,
+      "end": 71.0,
+      "dominant_mic": 0,
+      "energy": 0.021935664117336273
+    },
+    {
+      "start": 71.0,
+      "end": 72.0,
+      "dominant_mic": 1,
+      "energy": 0.04132993519306183
+    },
+    {
+      "start": 72.0,
+      "end": 73.0,
+      "dominant_mic": 1,
+      "energy": 0.03560727834701538
+    },
+    {
+      "start": 73.0,
+      "end": 74.0,
+      "dominant_mic": 0,
+      "energy": 0.027646586298942566
+    },
+    {
+      "start": 74.0,
+      "end": 75.0,
+      "dominant_mic": 0,
+      "energy": 0.027086587622761726
+    },
+    {
+      "start": 75.0,
+      "end": 76.0,
+      "dominant_mic": 1,
+      "energy": 0.03564855456352234
+    },
+    {
+      "start": 76.0,
+      "end": 77.0,
+      "dominant_mic": 1,
+      "energy": 0.02657136879861355
+    },
+    {
+      "start": 77.0,
+      "end": 78.0,
+      "dominant_mic": 1,
+      "energy": 0.01572970300912857
+    },
+    {
+      "start": 78.0,
+      "end": 79.0,
+      "dominant_mic": 1,
+      "energy": 0.018018081784248352
+    },
+    {
+      "start": 79.0,
+      "end": 80.0,
+      "dominant_mic": 1,
+      "energy": 0.017582237720489502
+    },
+    {
+      "start": 80.0,
+      "end": 81.0,
+      "dominant_mic": 0,
+      "energy": 0.012944299727678299
+    },
+    {
+      "start": 81.0,
+      "end": 82.0,
+      "dominant_mic": 0,
+      "energy": 0.01309165358543396
+    },
+    {
+      "start": 82.0,
+      "end": 83.0,
+      "dominant_mic": 0,
+      "energy": 0.020528169348835945
+    },
+    {
+      "start": 83.0,
+      "end": 84.0,
+      "dominant_mic": 0,
+      "energy": 0.017444269731640816
+    },
+    {
+      "start": 84.0,
+      "end": 85.0,
+      "dominant_mic": 0,
+      "energy": 0.010407383553683758
+    },
+    {
+      "start": 85.0,
+      "end": 86.0,
+      "dominant_mic": 1,
+      "energy": 0.04116407409310341
+    },
+    {
+      "start": 86.0,
+      "end": 87.0,
+      "dominant_mic": 1,
+      "energy": 0.021106628701090813
+    },
+    {
+      "start": 87.0,
+      "end": 88.0,
+      "dominant_mic": 1,
+      "energy": 0.02106272242963314
+    },
+    {
+      "start": 88.0,
+      "end": 89.0,
+      "dominant_mic": 0,
+      "energy": 0.008809841237962246
+    },
+    {
+      "start": 89.0,
+      "end": 90.0,
+      "dominant_mic": 0,
+      "energy": 0.12380985915660858
+    },
+    {
+      "start": 90.0,
+      "end": 91.0,
+      "dominant_mic": 0,
+      "energy": 0.11968600749969482
+    },
+    {
+      "start": 91.0,
+      "end": 92.0,
+      "dominant_mic": 0,
+      "energy": 0.06522668898105621
+    },
+    {
+      "start": 92.0,
+      "end": 93.0,
+      "dominant_mic": 0,
+      "energy": 0.055624086409807205
+    },
+    {
+      "start": 93.0,
+      "end": 94.0,
+      "dominant_mic": 0,
+      "energy": 0.02153039164841175
+    },
+    {
+      "start": 94.0,
+      "end": 95.0,
+      "dominant_mic": 1,
+      "energy": 0.027293557301163673
+    },
+    {
+      "start": 95.0,
+      "end": 96.0,
+      "dominant_mic": 1,
+      "energy": 0.028625722974538803
+    },
+    {
+      "start": 96.0,
+      "end": 97.0,
+      "dominant_mic": 1,
+      "energy": 0.029149668291211128
+    },
+    {
+      "start": 97.0,
+      "end": 98.0,
+      "dominant_mic": 1,
+      "energy": 0.07242881506681442
+    },
+    {
+      "start": 98.0,
+      "end": 99.0,
+      "dominant_mic": 1,
+      "energy": 0.058526769280433655
+    },
+    {
+      "start": 99.0,
+      "end": 100.0,
+      "dominant_mic": 1,
+      "energy": 0.05407772213220596
+    },
+    {
+      "start": 100.0,
+      "end": 101.0,
+      "dominant_mic": 1,
+      "energy": 0.05532415211200714
+    },
+    {
+      "start": 101.0,
+      "end": 102.0,
+      "dominant_mic": 1,
+      "energy": 0.2255815714597702
+    },
+    {
+      "start": 102.0,
+      "end": 103.0,
+      "dominant_mic": 1,
+      "energy": 0.11417698115110397
+    },
+    {
+      "start": 103.0,
+      "end": 104.0,
+      "dominant_mic": 1,
+      "energy": 0.06195439025759697
+    },
+    {
+      "start": 104.0,
+      "end": 105.0,
+      "dominant_mic": 1,
+      "energy": 0.02533147670328617
+    },
+    {
+      "start": 105.0,
+      "end": 106.0,
+      "dominant_mic": 1,
+      "energy": 0.025391533970832825
+    },
+    {
+      "start": 106.0,
+      "end": 107.0,
+      "dominant_mic": 0,
+      "energy": 0.09161580353975296
+    },
+    {
+      "start": 107.0,
+      "end": 108.0,
+      "dominant_mic": 0,
+      "energy": 0.04803410544991493
+    },
+    {
+      "start": 108.0,
+      "end": 109.0,
+      "dominant_mic": 1,
+      "energy": 0.04257999360561371
+    },
+    {
+      "start": 109.0,
+      "end": 110.0,
+      "dominant_mic": 1,
+      "energy": 0.030722154304385185
+    },
+    {
+      "start": 110.0,
+      "end": 111.0,
+      "dominant_mic": 0,
+      "energy": 0.07508775591850281
+    },
+    {
+      "start": 111.0,
+      "end": 112.0,
+      "dominant_mic": 0,
+      "energy": 0.041892487555742264
+    },
+    {
+      "start": 112.0,
+      "end": 113.0,
+      "dominant_mic": 0,
+      "energy": 0.0630970299243927
+    },
+    {
+      "start": 113.0,
+      "end": 114.0,
+      "dominant_mic": 0,
+      "energy": 0.16176119446754456
+    },
+    {
+      "start": 114.0,
+      "end": 115.0,
+      "dominant_mic": 1,
+      "energy": 0.07085580378770828
+    },
+    {
+      "start": 115.0,
+      "end": 116.0,
+      "dominant_mic": 1,
+      "energy": 0.04474311321973801
+    },
+    {
+      "start": 116.0,
+      "end": 117.0,
+      "dominant_mic": 1,
+      "energy": 0.01652918942272663
+    },
+    {
+      "start": 117.0,
+      "end": 118.0,
+      "dominant_mic": 1,
+      "energy": 0.024074694141745567
+    },
+    {
+      "start": 118.0,
+      "end": 119.0,
+      "dominant_mic": 1,
+      "energy": 0.016209127381443977
+    },
+    {
+      "start": 119.0,
+      "end": 120.0,
+      "dominant_mic": 1,
+      "energy": 0.026016827672719955
+    },
+    {
+      "start": 120.0,
+      "end": 121.0,
+      "dominant_mic": 0,
+      "energy": 0.07144123315811157
+    },
+    {
+      "start": 121.0,
+      "end": 122.0,
+      "dominant_mic": 0,
+      "energy": 0.043388187885284424
+    },
+    {
+      "start": 122.0,
+      "end": 123.0,
+      "dominant_mic": 0,
+      "energy": 0.015771370381116867
+    },
+    {
+      "start": 123.0,
+      "end": 124.0,
+      "dominant_mic": 0,
+      "energy": 0.04207818582653999
+    },
+    {
+      "start": 124.0,
+      "end": 125.0,
+      "dominant_mic": 0,
+      "energy": 0.07366301864385605
+    },
+    {
+      "start": 125.0,
+      "end": 126.0,
+      "dominant_mic": 0,
+      "energy": 0.048505157232284546
+    },
+    {
+      "start": 126.0,
+      "end": 127.0,
+      "dominant_mic": 0,
+      "energy": 0.0246778205037117
+    },
+    {
+      "start": 127.0,
+      "end": 128.0,
+      "dominant_mic": 0,
+      "energy": 0.027800410985946655
+    },
+    {
+      "start": 128.0,
+      "end": 129.0,
+      "dominant_mic": 0,
+      "energy": 0.019894694909453392
+    },
+    {
+      "start": 129.0,
+      "end": 130.0,
+      "dominant_mic": 1,
+      "energy": 0.012983184307813644
+    },
+    {
+      "start": 130.0,
+      "end": 131.0,
+      "dominant_mic": 0,
+      "energy": 0.013690446503460407
+    },
+    {
+      "start": 131.0,
+      "end": 132.0,
+      "dominant_mic": 1,
+      "energy": 0.013938752003014088
+    },
+    {
+      "start": 132.0,
+      "end": 133.0,
+      "dominant_mic": 1,
+      "energy": 0.023628829047083855
+    },
+    {
+      "start": 133.0,
+      "end": 134.0,
+      "dominant_mic": 0,
+      "energy": 0.02342602238059044
+    },
+    {
+      "start": 134.0,
+      "end": 135.0,
+      "dominant_mic": 0,
+      "energy": 0.04581101983785629
+    },
+    {
+      "start": 135.0,
+      "end": 136.0,
+      "dominant_mic": 0,
+      "energy": 0.03763364255428314
+    },
+    {
+      "start": 136.0,
+      "end": 137.0,
+      "dominant_mic": 1,
+      "energy": 0.014678128063678741
+    },
+    {
+      "start": 137.0,
+      "end": 138.0,
+      "dominant_mic": 1,
+      "energy": 0.010249570943415165
+    },
+    {
+      "start": 138.0,
+      "end": 139.0,
+      "dominant_mic": 1,
+      "energy": 0.03672728314995766
+    },
+    {
+      "start": 139.0,
+      "end": 140.0,
+      "dominant_mic": 1,
+      "energy": 0.040236946195364
+    },
+    {
+      "start": 140.0,
+      "end": 141.0,
+      "dominant_mic": 0,
+      "energy": 0.04227587580680847
+    },
+    {
+      "start": 141.0,
+      "end": 142.0,
+      "dominant_mic": 0,
+      "energy": 0.019485261291265488
+    },
+    {
+      "start": 142.0,
+      "end": 143.0,
+      "dominant_mic": 0,
+      "energy": 0.014058769680559635
+    },
+    {
+      "start": 143.0,
+      "end": 144.0,
+      "dominant_mic": 0,
+      "energy": 0.036038871854543686
+    },
+    {
+      "start": 144.0,
+      "end": 145.0,
+      "dominant_mic": 0,
+      "energy": 0.029668834060430527
+    },
+    {
+      "start": 145.0,
+      "end": 146.0,
+      "dominant_mic": 0,
+      "energy": 0.04528652876615524
+    },
+    {
+      "start": 146.0,
+      "end": 147.0,
+      "dominant_mic": 0,
+      "energy": 0.05670059844851494
+    },
+    {
+      "start": 147.0,
+      "end": 148.0,
+      "dominant_mic": 0,
+      "energy": 0.04555496945977211
+    },
+    {
+      "start": 148.0,
+      "end": 149.0,
+      "dominant_mic": 0,
+      "energy": 0.02345380000770092
+    },
+    {
+      "start": 149.0,
+      "end": 150.0,
+      "dominant_mic": 0,
+      "energy": 0.12158340215682983
+    },
+    {
+      "start": 150.0,
+      "end": 151.0,
+      "dominant_mic": 0,
+      "energy": 0.08769170939922333
+    },
+    {
+      "start": 151.0,
+      "end": 152.0,
+      "dominant_mic": 0,
+      "energy": 0.06927219033241272
+    },
+    {
+      "start": 152.0,
+      "end": 153.0,
+      "dominant_mic": 0,
+      "energy": 0.03516450896859169
+    },
+    {
+      "start": 153.0,
+      "end": 154.0,
+      "dominant_mic": 0,
+      "energy": 0.023478295654058456
+    },
+    {
+      "start": 154.0,
+      "end": 155.0,
+      "dominant_mic": 0,
+      "energy": 0.029720071703195572
+    },
+    {
+      "start": 155.0,
+      "end": 156.0,
+      "dominant_mic": 1,
+      "energy": 0.03190550208091736
+    },
+    {
+      "start": 156.0,
+      "end": 157.0,
+      "dominant_mic": 0,
+      "energy": 0.03719554841518402
+    },
+    {
+      "start": 157.0,
+      "end": 158.0,
+      "dominant_mic": 1,
+      "energy": 0.03335956111550331
+    },
+    {
+      "start": 158.0,
+      "end": 159.0,
+      "dominant_mic": 1,
+      "energy": 0.04131017625331879
+    },
+    {
+      "start": 159.0,
+      "end": 160.0,
+      "dominant_mic": 1,
+      "energy": 0.04049411416053772
+    },
+    {
+      "start": 160.0,
+      "end": 161.0,
+      "dominant_mic": 1,
+      "energy": 0.044450823217630386
+    },
+    {
+      "start": 161.0,
+      "end": 162.0,
+      "dominant_mic": 1,
+      "energy": 0.021009249612689018
+    },
+    {
+      "start": 162.0,
+      "end": 163.0,
+      "dominant_mic": 0,
+      "energy": 0.03962641581892967
+    },
+    {
+      "start": 163.0,
+      "end": 164.0,
+      "dominant_mic": 0,
+      "energy": 0.046951889991760254
+    },
+    {
+      "start": 164.0,
+      "end": 165.0,
+      "dominant_mic": 0,
+      "energy": 0.04454083740711212
+    },
+    {
+      "start": 165.0,
+      "end": 166.0,
+      "dominant_mic": 0,
+      "energy": 0.025035889819264412
+    },
+    {
+      "start": 166.0,
+      "end": 167.0,
+      "dominant_mic": 0,
+      "energy": 0.015996024012565613
+    },
+    {
+      "start": 167.0,
+      "end": 168.0,
+      "dominant_mic": 0,
+      "energy": 0.02265959233045578
+    },
+    {
+      "start": 168.0,
+      "end": 169.0,
+      "dominant_mic": 0,
+      "energy": 0.025156738236546516
+    },
+    {
+      "start": 169.0,
+      "end": 170.0,
+      "dominant_mic": 0,
+      "energy": 0.007387690711766481
+    },
+    {
+      "start": 170.0,
+      "end": 171.0,
+      "dominant_mic": 0,
+      "energy": 0.03542318940162659
+    },
+    {
+      "start": 171.0,
+      "end": 172.0,
+      "dominant_mic": 0,
+      "energy": 0.028704196214675903
+    },
+    {
+      "start": 172.0,
+      "end": 173.0,
+      "dominant_mic": 0,
+      "energy": 0.019810108467936516
+    },
+    {
+      "start": 173.0,
+      "end": 174.0,
+      "dominant_mic": 0,
+      "energy": 0.009156382642686367
+    },
+    {
+      "start": 174.0,
+      "end": 175.0,
+      "dominant_mic": 0,
+      "energy": 0.007665745448321104
+    },
+    {
+      "start": 175.0,
+      "end": 176.0,
+      "dominant_mic": 1,
+      "energy": 0.005396724678575993
+    },
+    {
+      "start": 176.0,
+      "end": 177.0,
+      "dominant_mic": 0,
+      "energy": 0.01834343932569027
+    },
+    {
+      "start": 177.0,
+      "end": 178.0,
+      "dominant_mic": 0,
+      "energy": 0.006033388897776604
+    },
+    {
+      "start": 178.0,
+      "end": 179.0,
+      "dominant_mic": 0,
+      "energy": 0.022024692967534065
+    },
+    {
+      "start": 179.0,
+      "end": 180.0,
+      "dominant_mic": 0,
+      "energy": 0.015347406268119812
+    },
+    {
+      "start": 180.0,
+      "end": 181.0,
+      "dominant_mic": 0,
+      "energy": 0.03037957474589348
+    },
+    {
+      "start": 181.0,
+      "end": 182.0,
+      "dominant_mic": 0,
+      "energy": 0.021514536812901497
+    },
+    {
+      "start": 182.0,
+      "end": 183.0,
+      "dominant_mic": 0,
+      "energy": 0.04193517565727234
+    },
+    {
+      "start": 183.0,
+      "end": 184.0,
+      "dominant_mic": 0,
+      "energy": 0.041906945407390594
+    },
+    {
+      "start": 184.0,
+      "end": 185.0,
+      "dominant_mic": 0,
+      "energy": 0.11149615049362183
+    },
+    {
+      "start": 185.0,
+      "end": 186.0,
+      "dominant_mic": 0,
+      "energy": 0.05235959216952324
+    },
+    {
+      "start": 186.0,
+      "end": 187.0,
+      "dominant_mic": 0,
+      "energy": 0.058428484946489334
+    },
+    {
+      "start": 187.0,
+      "end": 188.0,
+      "dominant_mic": 0,
+      "energy": 0.03941718116402626
+    },
+    {
+      "start": 188.0,
+      "end": 189.0,
+      "dominant_mic": 0,
+      "energy": 0.05099629610776901
+    },
+    {
+      "start": 189.0,
+      "end": 190.0,
+      "dominant_mic": 0,
+      "energy": 0.01798686571419239
+    },
+    {
+      "start": 190.0,
+      "end": 191.0,
+      "dominant_mic": 1,
+      "energy": 0.02161576971411705
+    },
+    {
+      "start": 191.0,
+      "end": 192.0,
+      "dominant_mic": 1,
+      "energy": 0.02114357054233551
+    },
+    {
+      "start": 192.0,
+      "end": 193.0,
+      "dominant_mic": 0,
+      "energy": 0.033672038465738297
+    },
+    {
+      "start": 193.0,
+      "end": 194.0,
+      "dominant_mic": 0,
+      "energy": 0.0283100213855505
+    },
+    {
+      "start": 194.0,
+      "end": 195.0,
+      "dominant_mic": 1,
+      "energy": 0.020352764055132866
+    },
+    {
+      "start": 195.0,
+      "end": 196.0,
+      "dominant_mic": 0,
+      "energy": 0.021995510905981064
+    },
+    {
+      "start": 196.0,
+      "end": 197.0,
+      "dominant_mic": 0,
+      "energy": 0.01668880693614483
+    },
+    {
+      "start": 197.0,
+      "end": 198.0,
+      "dominant_mic": 1,
+      "energy": 0.013050041161477566
+    },
+    {
+      "start": 198.0,
+      "end": 199.0,
+      "dominant_mic": 0,
+      "energy": 0.03809522092342377
+    },
+    {
+      "start": 199.0,
+      "end": 200.0,
+      "dominant_mic": 1,
+      "energy": 0.013524223119020462
+    },
+    {
+      "start": 200.0,
+      "end": 201.0,
+      "dominant_mic": 0,
+      "energy": 0.037741854786872864
+    },
+    {
+      "start": 201.0,
+      "end": 202.0,
+      "dominant_mic": 0,
+      "energy": 0.05579250678420067
+    },
+    {
+      "start": 202.0,
+      "end": 203.0,
+      "dominant_mic": 1,
+      "energy": 0.02090352587401867
+    },
+    {
+      "start": 203.0,
+      "end": 204.0,
+      "dominant_mic": 0,
+      "energy": 0.06393879652023315
+    },
+    {
+      "start": 204.0,
+      "end": 205.0,
+      "dominant_mic": 0,
+      "energy": 0.11062508076429367
+    },
+    {
+      "start": 205.0,
+      "end": 206.0,
+      "dominant_mic": 0,
+      "energy": 0.03563287481665611
+    },
+    {
+      "start": 206.0,
+      "end": 207.0,
+      "dominant_mic": 0,
+      "energy": 0.09000714123249054
+    },
+    {
+      "start": 207.0,
+      "end": 208.0,
+      "dominant_mic": 0,
+      "energy": 0.1455293446779251
+    },
+    {
+      "start": 208.0,
+      "end": 209.0,
+      "dominant_mic": 0,
+      "energy": 0.12369218468666077
+    },
+    {
+      "start": 209.0,
+      "end": 210.0,
+      "dominant_mic": 0,
+      "energy": 0.11332421004772186
+    },
+    {
+      "start": 210.0,
+      "end": 211.0,
+      "dominant_mic": 0,
+      "energy": 0.05433693528175354
+    },
+    {
+      "start": 211.0,
+      "end": 212.0,
+      "dominant_mic": 0,
+      "energy": 0.02892003022134304
+    },
+    {
+      "start": 212.0,
+      "end": 213.0,
+      "dominant_mic": 0,
+      "energy": 0.020443711429834366
+    },
+    {
+      "start": 213.0,
+      "end": 214.0,
+      "dominant_mic": 0,
+      "energy": 0.02132498286664486
+    },
+    {
+      "start": 214.0,
+      "end": 215.0,
+      "dominant_mic": 0,
+      "energy": 0.01886775717139244
+    },
+    {
+      "start": 215.0,
+      "end": 216.0,
+      "dominant_mic": 1,
+      "energy": 0.05865062400698662
+    },
+    {
+      "start": 216.0,
+      "end": 217.0,
+      "dominant_mic": 1,
+      "energy": 0.08441584557294846
+    },
+    {
+      "start": 217.0,
+      "end": 218.0,
+      "dominant_mic": 1,
+      "energy": 0.05152584984898567
+    },
+    {
+      "start": 218.0,
+      "end": 219.0,
+      "dominant_mic": 1,
+      "energy": 0.06361136585474014
+    },
+    {
+      "start": 219.0,
+      "end": 220.0,
+      "dominant_mic": 1,
+      "energy": 0.10656853020191193
+    },
+    {
+      "start": 220.0,
+      "end": 221.0,
+      "dominant_mic": 1,
+      "energy": 0.0772281065583229
+    },
+    {
+      "start": 221.0,
+      "end": 222.0,
+      "dominant_mic": 1,
+      "energy": 0.16451026499271393
+    },
+    {
+      "start": 222.0,
+      "end": 223.0,
+      "dominant_mic": 1,
+      "energy": 0.153769388794899
+    },
+    {
+      "start": 223.0,
+      "end": 224.0,
+      "dominant_mic": 1,
+      "energy": 0.06865768134593964
+    },
+    {
+      "start": 224.0,
+      "end": 225.0,
+      "dominant_mic": 1,
+      "energy": 0.08694496750831604
+    },
+    {
+      "start": 225.0,
+      "end": 226.0,
+      "dominant_mic": 1,
+      "energy": 0.07275591045618057
+    },
+    {
+      "start": 226.0,
+      "end": 227.0,
+      "dominant_mic": 1,
+      "energy": 0.06354186683893204
+    },
+    {
+      "start": 227.0,
+      "end": 228.0,
+      "dominant_mic": 1,
+      "energy": 0.08217678964138031
+    },
+    {
+      "start": 228.0,
+      "end": 229.0,
+      "dominant_mic": 1,
+      "energy": 0.15456372499465942
+    },
+    {
+      "start": 229.0,
+      "end": 230.0,
+      "dominant_mic": 1,
+      "energy": 0.11073939502239227
+    },
+    {
+      "start": 230.0,
+      "end": 231.0,
+      "dominant_mic": 1,
+      "energy": 0.09760656207799911
+    },
+    {
+      "start": 231.0,
+      "end": 232.0,
+      "dominant_mic": 1,
+      "energy": 0.1367444545030594
+    },
+    {
+      "start": 232.0,
+      "end": 233.0,
+      "dominant_mic": 1,
+      "energy": 0.11951368302106857
+    },
+    {
+      "start": 233.0,
+      "end": 234.0,
+      "dominant_mic": 1,
+      "energy": 0.10102251917123795
+    },
+    {
+      "start": 234.0,
+      "end": 235.0,
+      "dominant_mic": 1,
+      "energy": 0.025804387405514717
+    },
+    {
+      "start": 235.0,
+      "end": 236.0,
+      "dominant_mic": 1,
+      "energy": 0.04829500615596771
+    },
+    {
+      "start": 236.0,
+      "end": 237.0,
+      "dominant_mic": 1,
+      "energy": 0.08203752338886261
+    },
+    {
+      "start": 237.0,
+      "end": 238.0,
+      "dominant_mic": 1,
+      "energy": 0.033261559903621674
+    },
+    {
+      "start": 238.0,
+      "end": 239.0,
+      "dominant_mic": 1,
+      "energy": 0.03542611747980118
+    },
+    {
+      "start": 239.0,
+      "end": 240.0,
+      "dominant_mic": 1,
+      "energy": 0.03667246550321579
+    },
+    {
+      "start": 240.0,
+      "end": 241.0,
+      "dominant_mic": 1,
+      "energy": 0.035838257521390915
+    },
+    {
+      "start": 241.0,
+      "end": 242.0,
+      "dominant_mic": 1,
+      "energy": 0.03759132698178291
+    },
+    {
+      "start": 242.0,
+      "end": 243.0,
+      "dominant_mic": 1,
+      "energy": 0.05966177210211754
+    },
+    {
+      "start": 243.0,
+      "end": 244.0,
+      "dominant_mic": 1,
+      "energy": 0.04277578368782997
+    },
+    {
+      "start": 244.0,
+      "end": 245.0,
+      "dominant_mic": 1,
+      "energy": 0.08795927464962006
+    },
+    {
+      "start": 245.0,
+      "end": 246.0,
+      "dominant_mic": 1,
+      "energy": 0.06346198171377182
+    },
+    {
+      "start": 246.0,
+      "end": 247.0,
+      "dominant_mic": 1,
+      "energy": 0.06548377871513367
+    },
+    {
+      "start": 247.0,
+      "end": 248.0,
+      "dominant_mic": 1,
+      "energy": 0.05672679468989372
+    },
+    {
+      "start": 248.0,
+      "end": 249.0,
+      "dominant_mic": 1,
+      "energy": 0.0833129733800888
+    },
+    {
+      "start": 249.0,
+      "end": 250.0,
+      "dominant_mic": 1,
+      "energy": 0.060349833220243454
+    },
+    {
+      "start": 250.0,
+      "end": 251.0,
+      "dominant_mic": 1,
+      "energy": 0.06706788390874863
+    },
+    {
+      "start": 251.0,
+      "end": 252.0,
+      "dominant_mic": 1,
+      "energy": 0.06812027841806412
+    },
+    {
+      "start": 252.0,
+      "end": 253.0,
+      "dominant_mic": 1,
+      "energy": 0.06466611474752426
+    },
+    {
+      "start": 253.0,
+      "end": 254.0,
+      "dominant_mic": 1,
+      "energy": 0.040803734213113785
+    },
+    {
+      "start": 254.0,
+      "end": 255.0,
+      "dominant_mic": 1,
+      "energy": 0.0168423131108284
+    },
+    {
+      "start": 255.0,
+      "end": 256.0,
+      "dominant_mic": 1,
+      "energy": 0.04433663934469223
+    },
+    {
+      "start": 256.0,
+      "end": 257.0,
+      "dominant_mic": 1,
+      "energy": 0.04400864243507385
+    },
+    {
+      "start": 257.0,
+      "end": 258.0,
+      "dominant_mic": 1,
+      "energy": 0.046264659613370895
+    },
+    {
+      "start": 258.0,
+      "end": 259.0,
+      "dominant_mic": 1,
+      "energy": 0.040917038917541504
+    },
+    {
+      "start": 259.0,
+      "end": 260.0,
+      "dominant_mic": 1,
+      "energy": 0.06658922135829926
+    },
+    {
+      "start": 260.0,
+      "end": 261.0,
+      "dominant_mic": 1,
+      "energy": 0.03994594141840935
+    },
+    {
+      "start": 261.0,
+      "end": 262.0,
+      "dominant_mic": 1,
+      "energy": 0.08962635695934296
+    },
+    {
+      "start": 262.0,
+      "end": 263.0,
+      "dominant_mic": 1,
+      "energy": 0.05564241483807564
+    },
+    {
+      "start": 263.0,
+      "end": 264.0,
+      "dominant_mic": 1,
+      "energy": 0.051292650401592255
+    },
+    {
+      "start": 264.0,
+      "end": 265.0,
+      "dominant_mic": 0,
+      "energy": 0.0556178018450737
+    },
+    {
+      "start": 265.0,
+      "end": 266.0,
+      "dominant_mic": 0,
+      "energy": 0.07052075862884521
+    },
+    {
+      "start": 266.0,
+      "end": 267.0,
+      "dominant_mic": 1,
+      "energy": 0.03688734024763107
+    },
+    {
+      "start": 267.0,
+      "end": 268.0,
+      "dominant_mic": 1,
+      "energy": 0.09095124155282974
+    },
+    {
+      "start": 268.0,
+      "end": 269.0,
+      "dominant_mic": 1,
+      "energy": 0.06730357557535172
+    },
+    {
+      "start": 269.0,
+      "end": 270.0,
+      "dominant_mic": 0,
+      "energy": 0.125818133354187
+    },
+    {
+      "start": 270.0,
+      "end": 271.0,
+      "dominant_mic": 0,
+      "energy": 0.17136625945568085
+    },
+    {
+      "start": 271.0,
+      "end": 272.0,
+      "dominant_mic": 1,
+      "energy": 0.053433895111083984
+    },
+    {
+      "start": 272.0,
+      "end": 273.0,
+      "dominant_mic": 0,
+      "energy": 0.1330784559249878
+    },
+    {
+      "start": 273.0,
+      "end": 274.0,
+      "dominant_mic": 0,
+      "energy": 0.11299578100442886
+    },
+    {
+      "start": 274.0,
+      "end": 275.0,
+      "dominant_mic": 0,
+      "energy": 0.07689373195171356
+    },
+    {
+      "start": 275.0,
+      "end": 276.0,
+      "dominant_mic": 0,
+      "energy": 0.08898799121379852
+    },
+    {
+      "start": 276.0,
+      "end": 277.0,
+      "dominant_mic": 0,
+      "energy": 0.11333837360143661
+    },
+    {
+      "start": 277.0,
+      "end": 278.0,
+      "dominant_mic": 0,
+      "energy": 0.09879344701766968
+    },
+    {
+      "start": 278.0,
+      "end": 279.0,
+      "dominant_mic": 1,
+      "energy": 0.04251336306333542
+    },
+    {
+      "start": 279.0,
+      "end": 280.0,
+      "dominant_mic": 0,
+      "energy": 0.17315542697906494
+    },
+    {
+      "start": 280.0,
+      "end": 281.0,
+      "dominant_mic": 0,
+      "energy": 0.14353741705417633
+    },
+    {
+      "start": 281.0,
+      "end": 282.0,
+      "dominant_mic": 0,
+      "energy": 0.09759391099214554
+    },
+    {
+      "start": 282.0,
+      "end": 283.0,
+      "dominant_mic": 0,
+      "energy": 0.13317154347896576
+    },
+    {
+      "start": 283.0,
+      "end": 284.0,
+      "dominant_mic": 0,
+      "energy": 0.07286586612462997
+    },
+    {
+      "start": 284.0,
+      "end": 285.0,
+      "dominant_mic": 1,
+      "energy": 0.12888610363006592
+    },
+    {
+      "start": 285.0,
+      "end": 286.0,
+      "dominant_mic": 1,
+      "energy": 0.1520930379629135
+    },
+    {
+      "start": 286.0,
+      "end": 287.0,
+      "dominant_mic": 1,
+      "energy": 0.0996907502412796
+    },
+    {
+      "start": 287.0,
+      "end": 288.0,
+      "dominant_mic": 1,
+      "energy": 0.1548171192407608
+    },
+    {
+      "start": 288.0,
+      "end": 289.0,
+      "dominant_mic": 0,
+      "energy": 0.06574276089668274
+    },
+    {
+      "start": 289.0,
+      "end": 290.0,
+      "dominant_mic": 1,
+      "energy": 0.14020855724811554
+    },
+    {
+      "start": 290.0,
+      "end": 291.0,
+      "dominant_mic": 1,
+      "energy": 0.11222372949123383
+    },
+    {
+      "start": 291.0,
+      "end": 292.0,
+      "dominant_mic": 1,
+      "energy": 0.07770706713199615
+    },
+    {
+      "start": 292.0,
+      "end": 293.0,
+      "dominant_mic": 0,
+      "energy": 0.13867223262786865
+    },
+    {
+      "start": 293.0,
+      "end": 294.0,
+      "dominant_mic": 0,
+      "energy": 0.09926451742649078
+    },
+    {
+      "start": 294.0,
+      "end": 295.0,
+      "dominant_mic": 0,
+      "energy": 0.15219776332378387
+    },
+    {
+      "start": 295.0,
+      "end": 296.0,
+      "dominant_mic": 0,
+      "energy": 0.12082549929618835
+    },
+    {
+      "start": 296.0,
+      "end": 297.0,
+      "dominant_mic": 1,
+      "energy": 0.08122780919075012
+    },
+    {
+      "start": 297.0,
+      "end": 298.0,
+      "dominant_mic": 0,
+      "energy": 0.14670713245868683
+    },
+    {
+      "start": 298.0,
+      "end": 299.0,
+      "dominant_mic": 0,
+      "energy": 0.12022559344768524
+    },
+    {
+      "start": 299.0,
+      "end": 300.0,
+      "dominant_mic": 0,
+      "energy": 0.16238689422607422
+    },
+    {
+      "start": 300.0,
+      "end": 301.0,
+      "dominant_mic": 1,
+      "energy": 0.3017811179161072
+    },
+    {
+      "start": 301.0,
+      "end": 302.0,
+      "dominant_mic": 1,
+      "energy": 0.1692337989807129
+    },
+    {
+      "start": 302.0,
+      "end": 303.0,
+      "dominant_mic": 1,
+      "energy": 0.16987662017345428
+    },
+    {
+      "start": 303.0,
+      "end": 304.0,
+      "dominant_mic": 1,
+      "energy": 0.17139410972595215
+    },
+    {
+      "start": 304.0,
+      "end": 305.0,
+      "dominant_mic": 1,
+      "energy": 0.17226675152778625
+    },
+    {
+      "start": 305.0,
+      "end": 306.0,
+      "dominant_mic": 1,
+      "energy": 0.17085549235343933
+    },
+    {
+      "start": 306.0,
+      "end": 307.0,
+      "dominant_mic": 1,
+      "energy": 0.14501391351222992
+    },
+    {
+      "start": 307.0,
+      "end": 308.0,
+      "dominant_mic": 1,
+      "energy": 0.13301873207092285
+    },
+    {
+      "start": 308.0,
+      "end": 309.0,
+      "dominant_mic": 1,
+      "energy": 0.1251484900712967
+    },
+    {
+      "start": 309.0,
+      "end": 310.0,
+      "dominant_mic": 1,
+      "energy": 0.08127839863300323
+    },
+    {
+      "start": 310.0,
+      "end": 311.0,
+      "dominant_mic": 0,
+      "energy": 0.11034528911113739
+    },
+    {
+      "start": 311.0,
+      "end": 312.0,
+      "dominant_mic": 0,
+      "energy": 0.09036505967378616
+    },
+    {
+      "start": 312.0,
+      "end": 313.0,
+      "dominant_mic": 0,
+      "energy": 0.08063753694295883
+    },
+    {
+      "start": 313.0,
+      "end": 314.0,
+      "dominant_mic": 1,
+      "energy": 0.08005914837121964
+    },
+    {
+      "start": 314.0,
+      "end": 315.0,
+      "dominant_mic": 0,
+      "energy": 0.08002090454101562
+    },
+    {
+      "start": 315.0,
+      "end": 316.0,
+      "dominant_mic": 1,
+      "energy": 0.1424952745437622
+    },
+    {
+      "start": 316.0,
+      "end": 317.0,
+      "dominant_mic": 1,
+      "energy": 0.09139378368854523
+    },
+    {
+      "start": 317.0,
+      "end": 318.0,
+      "dominant_mic": 1,
+      "energy": 0.11660794913768768
+    },
+    {
+      "start": 318.0,
+      "end": 319.0,
+      "dominant_mic": 1,
+      "energy": 0.11244383454322815
+    },
+    {
+      "start": 319.0,
+      "end": 320.0,
+      "dominant_mic": 1,
+      "energy": 0.15227897465229034
+    },
+    {
+      "start": 320.0,
+      "end": 321.0,
+      "dominant_mic": 0,
+      "energy": 0.057321857661008835
+    },
+    {
+      "start": 321.0,
+      "end": 322.0,
+      "dominant_mic": 1,
+      "energy": 0.06469301134347916
+    },
+    {
+      "start": 322.0,
+      "end": 323.0,
+      "dominant_mic": 0,
+      "energy": 0.08699410408735275
+    },
+    {
+      "start": 323.0,
+      "end": 324.0,
+      "dominant_mic": 0,
+      "energy": 0.088143490254879
+    },
+    {
+      "start": 324.0,
+      "end": 325.0,
+      "dominant_mic": 1,
+      "energy": 0.09821805357933044
+    },
+    {
+      "start": 325.0,
+      "end": 326.0,
+      "dominant_mic": 0,
+      "energy": 0.08216443657875061
+    },
+    {
+      "start": 326.0,
+      "end": 327.0,
+      "dominant_mic": 0,
+      "energy": 0.08820506930351257
+    },
+    {
+      "start": 327.0,
+      "end": 328.0,
+      "dominant_mic": 0,
+      "energy": 0.04009518399834633
+    },
+    {
+      "start": 328.0,
+      "end": 329.0,
+      "dominant_mic": 0,
+      "energy": 0.08354781568050385
+    },
+    {
+      "start": 329.0,
+      "end": 330.0,
+      "dominant_mic": 1,
+      "energy": 0.08818025141954422
+    },
+    {
+      "start": 330.0,
+      "end": 331.0,
+      "dominant_mic": 1,
+      "energy": 0.09282470494508743
+    },
+    {
+      "start": 331.0,
+      "end": 332.0,
+      "dominant_mic": 0,
+      "energy": 0.10329792648553848
+    },
+    {
+      "start": 332.0,
+      "end": 333.0,
+      "dominant_mic": 0,
+      "energy": 0.10137151926755905
+    },
+    {
+      "start": 333.0,
+      "end": 334.0,
+      "dominant_mic": 0,
+      "energy": 0.11320391297340393
+    },
+    {
+      "start": 334.0,
+      "end": 335.0,
+      "dominant_mic": 0,
+      "energy": 0.12308310717344284
+    },
+    {
+      "start": 335.0,
+      "end": 336.0,
+      "dominant_mic": 0,
+      "energy": 0.10441842675209045
+    },
+    {
+      "start": 336.0,
+      "end": 337.0,
+      "dominant_mic": 0,
+      "energy": 0.09175033867359161
+    },
+    {
+      "start": 337.0,
+      "end": 338.0,
+      "dominant_mic": 0,
+      "energy": 0.11962415277957916
+    },
+    {
+      "start": 338.0,
+      "end": 339.0,
+      "dominant_mic": 0,
+      "energy": 0.1804492175579071
+    },
+    {
+      "start": 339.0,
+      "end": 340.0,
+      "dominant_mic": 0,
+      "energy": 0.10156818479299545
+    },
+    {
+      "start": 340.0,
+      "end": 341.0,
+      "dominant_mic": 0,
+      "energy": 0.16533756256103516
+    },
+    {
+      "start": 341.0,
+      "end": 342.0,
+      "dominant_mic": 0,
+      "energy": 0.1286534070968628
+    },
+    {
+      "start": 342.0,
+      "end": 343.0,
+      "dominant_mic": 0,
+      "energy": 0.22532574832439423
+    },
+    {
+      "start": 343.0,
+      "end": 344.0,
+      "dominant_mic": 0,
+      "energy": 0.09657501429319382
+    },
+    {
+      "start": 344.0,
+      "end": 345.0,
+      "dominant_mic": 0,
+      "energy": 0.12263356894254684
+    },
+    {
+      "start": 345.0,
+      "end": 346.0,
+      "dominant_mic": 0,
+      "energy": 0.1419435292482376
+    },
+    {
+      "start": 346.0,
+      "end": 347.0,
+      "dominant_mic": 0,
+      "energy": 0.12164619565010071
+    },
+    {
+      "start": 347.0,
+      "end": 348.0,
+      "dominant_mic": 0,
+      "energy": 0.10581369698047638
+    },
+    {
+      "start": 348.0,
+      "end": 349.0,
+      "dominant_mic": 0,
+      "energy": 0.07813725620508194
+    },
+    {
+      "start": 349.0,
+      "end": 350.0,
+      "dominant_mic": 0,
+      "energy": 0.14869920909404755
+    },
+    {
+      "start": 350.0,
+      "end": 351.0,
+      "dominant_mic": 0,
+      "energy": 0.15406611561775208
+    },
+    {
+      "start": 351.0,
+      "end": 352.0,
+      "dominant_mic": 1,
+      "energy": 0.12674342095851898
+    },
+    {
+      "start": 352.0,
+      "end": 353.0,
+      "dominant_mic": 0,
+      "energy": 0.2907458543777466
+    },
+    {
+      "start": 353.0,
+      "end": 354.0,
+      "dominant_mic": 0,
+      "energy": 0.2732909023761749
+    },
+    {
+      "start": 354.0,
+      "end": 355.0,
+      "dominant_mic": 0,
+      "energy": 0.24178777635097504
+    },
+    {
+      "start": 355.0,
+      "end": 356.0,
+      "dominant_mic": 0,
+      "energy": 0.15303997695446014
+    },
+    {
+      "start": 356.0,
+      "end": 357.0,
+      "dominant_mic": 0,
+      "energy": 0.18563807010650635
+    },
+    {
+      "start": 357.0,
+      "end": 358.0,
+      "dominant_mic": 0,
+      "energy": 0.10398551821708679
+    },
+    {
+      "start": 358.0,
+      "end": 359.0,
+      "dominant_mic": 0,
+      "energy": 0.12725138664245605
+    },
+    {
+      "start": 359.0,
+      "end": 360.0,
+      "dominant_mic": 0,
+      "energy": 0.14560075104236603
+    },
+    {
+      "start": 360.0,
+      "end": 361.0,
+      "dominant_mic": 0,
+      "energy": 0.15319424867630005
+    },
+    {
+      "start": 361.0,
+      "end": 362.0,
+      "dominant_mic": 0,
+      "energy": 0.10900723189115524
+    },
+    {
+      "start": 362.0,
+      "end": 363.0,
+      "dominant_mic": 0,
+      "energy": 0.07691923528909683
+    },
+    {
+      "start": 363.0,
+      "end": 364.0,
+      "dominant_mic": 1,
+      "energy": 0.07785341888666153
+    },
+    {
+      "start": 364.0,
+      "end": 365.0,
+      "dominant_mic": 1,
+      "energy": 0.2177038937807083
+    },
+    {
+      "start": 365.0,
+      "end": 366.0,
+      "dominant_mic": 0,
+      "energy": 0.14837028086185455
+    },
+    {
+      "start": 366.0,
+      "end": 367.0,
+      "dominant_mic": 0,
+      "energy": 0.11625801771879196
+    },
+    {
+      "start": 367.0,
+      "end": 368.0,
+      "dominant_mic": 0,
+      "energy": 0.12603281438350677
+    },
+    {
+      "start": 368.0,
+      "end": 369.0,
+      "dominant_mic": 0,
+      "energy": 0.11806745827198029
+    },
+    {
+      "start": 369.0,
+      "end": 370.0,
+      "dominant_mic": 0,
+      "energy": 0.032744307070970535
+    },
+    {
+      "start": 370.0,
+      "end": 371.0,
+      "dominant_mic": 0,
+      "energy": 0.12133318930864334
+    },
+    {
+      "start": 371.0,
+      "end": 372.0,
+      "dominant_mic": 0,
+      "energy": 0.062465183436870575
+    },
+    {
+      "start": 372.0,
+      "end": 373.0,
+      "dominant_mic": 0,
+      "energy": 0.08792408555746078
+    },
+    {
+      "start": 373.0,
+      "end": 374.0,
+      "dominant_mic": 0,
+      "energy": 0.08157364279031754
+    },
+    {
+      "start": 374.0,
+      "end": 375.0,
+      "dominant_mic": 1,
+      "energy": 0.06785935908555984
+    },
+    {
+      "start": 375.0,
+      "end": 376.0,
+      "dominant_mic": 0,
+      "energy": 0.062412623316049576
+    },
+    {
+      "start": 376.0,
+      "end": 377.0,
+      "dominant_mic": 0,
+      "energy": 0.0379302054643631
+    },
+    {
+      "start": 377.0,
+      "end": 378.0,
+      "dominant_mic": 0,
+      "energy": 0.0703059658408165
+    },
+    {
+      "start": 378.0,
+      "end": 379.0,
+      "dominant_mic": 0,
+      "energy": 0.1100996658205986
+    },
+    {
+      "start": 379.0,
+      "end": 380.0,
+      "dominant_mic": 0,
+      "energy": 0.08155348151922226
+    },
+    {
+      "start": 380.0,
+      "end": 381.0,
+      "dominant_mic": 0,
+      "energy": 0.06511863321065903
+    },
+    {
+      "start": 381.0,
+      "end": 382.0,
+      "dominant_mic": 0,
+      "energy": 0.1088990867137909
+    },
+    {
+      "start": 382.0,
+      "end": 383.0,
+      "dominant_mic": 0,
+      "energy": 0.08521346747875214
+    },
+    {
+      "start": 383.0,
+      "end": 384.0,
+      "dominant_mic": 0,
+      "energy": 0.06668222695589066
+    },
+    {
+      "start": 384.0,
+      "end": 385.0,
+      "dominant_mic": 1,
+      "energy": 0.07493560761213303
+    },
+    {
+      "start": 385.0,
+      "end": 386.0,
+      "dominant_mic": 1,
+      "energy": 0.06381428241729736
+    },
+    {
+      "start": 386.0,
+      "end": 387.0,
+      "dominant_mic": 1,
+      "energy": 0.06502498686313629
+    },
+    {
+      "start": 387.0,
+      "end": 388.0,
+      "dominant_mic": 1,
+      "energy": 0.03243165463209152
+    },
+    {
+      "start": 388.0,
+      "end": 389.0,
+      "dominant_mic": 1,
+      "energy": 0.11376375705003738
+    },
+    {
+      "start": 389.0,
+      "end": 390.0,
+      "dominant_mic": 1,
+      "energy": 0.10431698709726334
+    },
+    {
+      "start": 390.0,
+      "end": 391.0,
+      "dominant_mic": 1,
+      "energy": 0.0871964618563652
+    },
+    {
+      "start": 391.0,
+      "end": 392.0,
+      "dominant_mic": 1,
+      "energy": 0.08504753559827805
+    },
+    {
+      "start": 392.0,
+      "end": 393.0,
+      "dominant_mic": 1,
+      "energy": 0.054777588695287704
+    },
+    {
+      "start": 393.0,
+      "end": 394.0,
+      "dominant_mic": 1,
+      "energy": 0.11202732473611832
+    },
+    {
+      "start": 394.0,
+      "end": 395.0,
+      "dominant_mic": 1,
+      "energy": 0.1023125946521759
+    },
+    {
+      "start": 395.0,
+      "end": 396.0,
+      "dominant_mic": 1,
+      "energy": 0.12158478796482086
+    },
+    {
+      "start": 396.0,
+      "end": 397.0,
+      "dominant_mic": 0,
+      "energy": 0.11730055510997772
+    },
+    {
+      "start": 397.0,
+      "end": 398.0,
+      "dominant_mic": 0,
+      "energy": 0.18291443586349487
+    },
+    {
+      "start": 398.0,
+      "end": 399.0,
+      "dominant_mic": 0,
+      "energy": 0.1609039157629013
+    },
+    {
+      "start": 399.0,
+      "end": 400.0,
+      "dominant_mic": 0,
+      "energy": 0.13125751912593842
+    },
+    {
+      "start": 400.0,
+      "end": 401.0,
+      "dominant_mic": 1,
+      "energy": 0.07466211169958115
+    },
+    {
+      "start": 401.0,
+      "end": 402.0,
+      "dominant_mic": 1,
+      "energy": 0.12625187635421753
+    },
+    {
+      "start": 402.0,
+      "end": 403.0,
+      "dominant_mic": 1,
+      "energy": 0.12178757786750793
+    },
+    {
+      "start": 403.0,
+      "end": 404.0,
+      "dominant_mic": 0,
+      "energy": 0.16061097383499146
+    },
+    {
+      "start": 404.0,
+      "end": 405.0,
+      "dominant_mic": 0,
+      "energy": 0.16440452635288239
+    },
+    {
+      "start": 405.0,
+      "end": 406.0,
+      "dominant_mic": 0,
+      "energy": 0.10672444850206375
+    },
+    {
+      "start": 406.0,
+      "end": 407.0,
+      "dominant_mic": 0,
+      "energy": 0.13037680089473724
+    },
+    {
+      "start": 407.0,
+      "end": 408.0,
+      "dominant_mic": 0,
+      "energy": 0.0681299939751625
+    },
+    {
+      "start": 408.0,
+      "end": 409.0,
+      "dominant_mic": 0,
+      "energy": 0.09314371645450592
+    },
+    {
+      "start": 409.0,
+      "end": 410.0,
+      "dominant_mic": 1,
+      "energy": 0.09149692207574844
+    },
+    {
+      "start": 410.0,
+      "end": 411.0,
+      "dominant_mic": 1,
+      "energy": 0.05266084522008896
+    },
+    {
+      "start": 411.0,
+      "end": 412.0,
+      "dominant_mic": 0,
+      "energy": 0.08309462666511536
+    },
+    {
+      "start": 412.0,
+      "end": 413.0,
+      "dominant_mic": 0,
+      "energy": 0.11219211667776108
+    },
+    {
+      "start": 413.0,
+      "end": 414.0,
+      "dominant_mic": 0,
+      "energy": 0.10902808606624603
+    },
+    {
+      "start": 414.0,
+      "end": 415.0,
+      "dominant_mic": 0,
+      "energy": 0.10222060233354568
+    },
+    {
+      "start": 415.0,
+      "end": 416.0,
+      "dominant_mic": 0,
+      "energy": 0.09439749270677567
+    },
+    {
+      "start": 416.0,
+      "end": 417.0,
+      "dominant_mic": 1,
+      "energy": 0.10865257680416107
+    },
+    {
+      "start": 417.0,
+      "end": 418.0,
+      "dominant_mic": 1,
+      "energy": 0.11680720746517181
+    },
+    {
+      "start": 418.0,
+      "end": 419.0,
+      "dominant_mic": 1,
+      "energy": 0.04147177189588547
+    },
+    {
+      "start": 419.0,
+      "end": 420.0,
+      "dominant_mic": 1,
+      "energy": 0.1252642273902893
+    },
+    {
+      "start": 420.0,
+      "end": 421.0,
+      "dominant_mic": 1,
+      "energy": 0.07152430713176727
+    },
+    {
+      "start": 421.0,
+      "end": 422.0,
+      "dominant_mic": 1,
+      "energy": 0.04859999194741249
+    },
+    {
+      "start": 422.0,
+      "end": 423.0,
+      "dominant_mic": 1,
+      "energy": 0.05059969425201416
+    },
+    {
+      "start": 423.0,
+      "end": 424.0,
+      "dominant_mic": 1,
+      "energy": 0.07814749330282211
+    },
+    {
+      "start": 424.0,
+      "end": 425.0,
+      "dominant_mic": 0,
+      "energy": 0.06227808818221092
+    },
+    {
+      "start": 425.0,
+      "end": 426.0,
+      "dominant_mic": 0,
+      "energy": 0.033826980739831924
+    },
+    {
+      "start": 426.0,
+      "end": 427.0,
+      "dominant_mic": 1,
+      "energy": 0.038126129657030106
+    },
+    {
+      "start": 427.0,
+      "end": 428.0,
+      "dominant_mic": 1,
+      "energy": 0.04958907514810562
+    },
+    {
+      "start": 428.0,
+      "end": 429.0,
+      "dominant_mic": 1,
+      "energy": 0.05092591419816017
+    },
+    {
+      "start": 429.0,
+      "end": 430.0,
+      "dominant_mic": 0,
+      "energy": 0.05968860164284706
+    },
+    {
+      "start": 430.0,
+      "end": 431.0,
+      "dominant_mic": 0,
+      "energy": 0.09954428672790527
+    },
+    {
+      "start": 431.0,
+      "end": 432.0,
+      "dominant_mic": 0,
+      "energy": 0.08191709220409393
+    },
+    {
+      "start": 432.0,
+      "end": 433.0,
+      "dominant_mic": 1,
+      "energy": 0.031772248446941376
+    },
+    {
+      "start": 433.0,
+      "end": 434.0,
+      "dominant_mic": 0,
+      "energy": 0.03832037374377251
+    },
+    {
+      "start": 434.0,
+      "end": 435.0,
+      "dominant_mic": 0,
+      "energy": 0.04461560770869255
+    },
+    {
+      "start": 435.0,
+      "end": 436.0,
+      "dominant_mic": 0,
+      "energy": 0.08222460746765137
+    },
+    {
+      "start": 436.0,
+      "end": 437.0,
+      "dominant_mic": 0,
+      "energy": 0.07930627465248108
+    },
+    {
+      "start": 437.0,
+      "end": 438.0,
+      "dominant_mic": 0,
+      "energy": 0.08518661558628082
+    },
+    {
+      "start": 438.0,
+      "end": 439.0,
+      "dominant_mic": 0,
+      "energy": 0.14355915784835815
+    },
+    {
+      "start": 439.0,
+      "end": 440.0,
+      "dominant_mic": 1,
+      "energy": 0.06649892032146454
+    },
+    {
+      "start": 440.0,
+      "end": 441.0,
+      "dominant_mic": 0,
+      "energy": 0.05292560160160065
+    },
+    {
+      "start": 441.0,
+      "end": 442.0,
+      "dominant_mic": 0,
+      "energy": 0.11469428986310959
+    },
+    {
+      "start": 442.0,
+      "end": 443.0,
+      "dominant_mic": 0,
+      "energy": 0.12490180134773254
+    },
+    {
+      "start": 443.0,
+      "end": 444.0,
+      "dominant_mic": 1,
+      "energy": 0.06724277138710022
+    },
+    {
+      "start": 444.0,
+      "end": 445.0,
+      "dominant_mic": 0,
+      "energy": 0.08058971166610718
+    },
+    {
+      "start": 445.0,
+      "end": 446.0,
+      "dominant_mic": 0,
+      "energy": 0.1343323141336441
+    },
+    {
+      "start": 446.0,
+      "end": 447.0,
+      "dominant_mic": 0,
+      "energy": 0.14819546043872833
+    },
+    {
+      "start": 447.0,
+      "end": 448.0,
+      "dominant_mic": 0,
+      "energy": 0.12981879711151123
+    },
+    {
+      "start": 448.0,
+      "end": 449.0,
+      "dominant_mic": 0,
+      "energy": 0.21870316565036774
+    },
+    {
+      "start": 449.0,
+      "end": 450.0,
+      "dominant_mic": 0,
+      "energy": 0.10534253716468811
+    },
+    {
+      "start": 450.0,
+      "end": 451.0,
+      "dominant_mic": 0,
+      "energy": 0.20331956446170807
+    },
+    {
+      "start": 451.0,
+      "end": 452.0,
+      "dominant_mic": 0,
+      "energy": 0.1676410585641861
+    },
+    {
+      "start": 452.0,
+      "end": 453.0,
+      "dominant_mic": 0,
+      "energy": 0.20732033252716064
+    },
+    {
+      "start": 453.0,
+      "end": 454.0,
+      "dominant_mic": 0,
+      "energy": 0.2259928435087204
+    },
+    {
+      "start": 454.0,
+      "end": 455.0,
+      "dominant_mic": 0,
+      "energy": 0.14102786779403687
+    },
+    {
+      "start": 455.0,
+      "end": 456.0,
+      "dominant_mic": 0,
+      "energy": 0.09268094599246979
+    },
+    {
+      "start": 456.0,
+      "end": 457.0,
+      "dominant_mic": 1,
+      "energy": 0.03892629221081734
+    },
+    {
+      "start": 457.0,
+      "end": 458.0,
+      "dominant_mic": 0,
+      "energy": 0.09966694563627243
+    },
+    {
+      "start": 458.0,
+      "end": 459.0,
+      "dominant_mic": 0,
+      "energy": 0.10560671985149384
+    },
+    {
+      "start": 459.0,
+      "end": 460.0,
+      "dominant_mic": 0,
+      "energy": 0.058100372552871704
+    },
+    {
+      "start": 460.0,
+      "end": 461.0,
+      "dominant_mic": 0,
+      "energy": 0.10493814945220947
+    },
+    {
+      "start": 461.0,
+      "end": 462.0,
+      "dominant_mic": 0,
+      "energy": 0.04428038373589516
+    },
+    {
+      "start": 462.0,
+      "end": 463.0,
+      "dominant_mic": 0,
+      "energy": 0.05915708467364311
+    },
+    {
+      "start": 463.0,
+      "end": 464.0,
+      "dominant_mic": 1,
+      "energy": 0.11568895727396011
+    },
+    {
+      "start": 464.0,
+      "end": 465.0,
+      "dominant_mic": 1,
+      "energy": 0.04939204826951027
+    },
+    {
+      "start": 465.0,
+      "end": 466.0,
+      "dominant_mic": 0,
+      "energy": 0.05648904666304588
+    },
+    {
+      "start": 466.0,
+      "end": 467.0,
+      "dominant_mic": 0,
+      "energy": 0.09604468196630478
+    },
+    {
+      "start": 467.0,
+      "end": 468.0,
+      "dominant_mic": 0,
+      "energy": 0.08974826335906982
+    },
+    {
+      "start": 468.0,
+      "end": 469.0,
+      "dominant_mic": 0,
+      "energy": 0.09211071580648422
+    },
+    {
+      "start": 469.0,
+      "end": 470.0,
+      "dominant_mic": 0,
+      "energy": 0.07788214832544327
+    },
+    {
+      "start": 470.0,
+      "end": 471.0,
+      "dominant_mic": 0,
+      "energy": 0.023207180202007294
+    },
+    {
+      "start": 471.0,
+      "end": 472.0,
+      "dominant_mic": 0,
+      "energy": 0.044978391379117966
+    },
+    {
+      "start": 472.0,
+      "end": 473.0,
+      "dominant_mic": 0,
+      "energy": 0.05276891961693764
+    },
+    {
+      "start": 473.0,
+      "end": 474.0,
+      "dominant_mic": 1,
+      "energy": 0.0652465969324112
+    },
+    {
+      "start": 474.0,
+      "end": 475.0,
+      "dominant_mic": 1,
+      "energy": 0.045348864048719406
+    },
+    {
+      "start": 475.0,
+      "end": 476.0,
+      "dominant_mic": 1,
+      "energy": 0.05982767045497894
+    },
+    {
+      "start": 476.0,
+      "end": 477.0,
+      "dominant_mic": 1,
+      "energy": 0.057853423058986664
+    },
+    {
+      "start": 477.0,
+      "end": 478.0,
+      "dominant_mic": 0,
+      "energy": 0.09424211084842682
+    },
+    {
+      "start": 478.0,
+      "end": 479.0,
+      "dominant_mic": 1,
+      "energy": 0.07642007619142532
+    },
+    {
+      "start": 479.0,
+      "end": 480.0,
+      "dominant_mic": 0,
+      "energy": 0.0453723706305027
+    },
+    {
+      "start": 480.0,
+      "end": 481.0,
+      "dominant_mic": 1,
+      "energy": 0.03022715076804161
+    },
+    {
+      "start": 481.0,
+      "end": 482.0,
+      "dominant_mic": 0,
+      "energy": 0.08581816405057907
+    },
+    {
+      "start": 482.0,
+      "end": 483.0,
+      "dominant_mic": 0,
+      "energy": 0.057868532836437225
+    },
+    {
+      "start": 483.0,
+      "end": 484.0,
+      "dominant_mic": 0,
+      "energy": 0.04305735602974892
+    },
+    {
+      "start": 484.0,
+      "end": 485.0,
+      "dominant_mic": 0,
+      "energy": 0.03882267326116562
+    },
+    {
+      "start": 485.0,
+      "end": 486.0,
+      "dominant_mic": 1,
+      "energy": 0.01611204817891121
+    },
+    {
+      "start": 486.0,
+      "end": 487.0,
+      "dominant_mic": 1,
+      "energy": 0.015860574319958687
+    },
+    {
+      "start": 487.0,
+      "end": 488.0,
+      "dominant_mic": 0,
+      "energy": 0.05161093920469284
+    },
+    {
+      "start": 488.0,
+      "end": 489.0,
+      "dominant_mic": 0,
+      "energy": 0.07092414796352386
+    },
+    {
+      "start": 489.0,
+      "end": 490.0,
+      "dominant_mic": 0,
+      "energy": 0.05497153103351593
+    },
+    {
+      "start": 490.0,
+      "end": 491.0,
+      "dominant_mic": 0,
+      "energy": 0.08251262456178665
+    },
+    {
+      "start": 491.0,
+      "end": 492.0,
+      "dominant_mic": 0,
+      "energy": 0.09229937195777893
+    },
+    {
+      "start": 492.0,
+      "end": 493.0,
+      "dominant_mic": 0,
+      "energy": 0.05672560632228851
+    },
+    {
+      "start": 493.0,
+      "end": 494.0,
+      "dominant_mic": 1,
+      "energy": 0.08532486110925674
+    },
+    {
+      "start": 494.0,
+      "end": 495.0,
+      "dominant_mic": 0,
+      "energy": 0.03203272819519043
+    },
+    {
+      "start": 495.0,
+      "end": 496.0,
+      "dominant_mic": 1,
+      "energy": 0.03342975303530693
+    },
+    {
+      "start": 496.0,
+      "end": 497.0,
+      "dominant_mic": 0,
+      "energy": 0.05430480092763901
+    },
+    {
+      "start": 497.0,
+      "end": 498.0,
+      "dominant_mic": 0,
+      "energy": 0.18402394652366638
+    },
+    {
+      "start": 498.0,
+      "end": 499.0,
+      "dominant_mic": 0,
+      "energy": 0.0653197392821312
+    },
+    {
+      "start": 499.0,
+      "end": 500.0,
+      "dominant_mic": 0,
+      "energy": 0.04627625644207001
+    },
+    {
+      "start": 500.0,
+      "end": 501.0,
+      "dominant_mic": 1,
+      "energy": 0.07854142785072327
+    },
+    {
+      "start": 501.0,
+      "end": 502.0,
+      "dominant_mic": 0,
+      "energy": 0.09501353651285172
+    },
+    {
+      "start": 502.0,
+      "end": 503.0,
+      "dominant_mic": 0,
+      "energy": 0.08441899716854095
+    },
+    {
+      "start": 503.0,
+      "end": 504.0,
+      "dominant_mic": 1,
+      "energy": 0.10203897953033447
+    },
+    {
+      "start": 504.0,
+      "end": 505.0,
+      "dominant_mic": 0,
+      "energy": 0.0566750094294548
+    },
+    {
+      "start": 505.0,
+      "end": 506.0,
+      "dominant_mic": 0,
+      "energy": 0.08347760885953903
+    },
+    {
+      "start": 506.0,
+      "end": 507.0,
+      "dominant_mic": 1,
+      "energy": 0.08494947850704193
+    },
+    {
+      "start": 507.0,
+      "end": 508.0,
+      "dominant_mic": 0,
+      "energy": 0.13422492146492004
+    },
+    {
+      "start": 508.0,
+      "end": 509.0,
+      "dominant_mic": 0,
+      "energy": 0.07291345298290253
+    },
+    {
+      "start": 509.0,
+      "end": 510.0,
+      "dominant_mic": 0,
+      "energy": 0.02912154607474804
+    },
+    {
+      "start": 510.0,
+      "end": 511.0,
+      "dominant_mic": 0,
+      "energy": 0.023268867284059525
+    },
+    {
+      "start": 511.0,
+      "end": 512.0,
+      "dominant_mic": 0,
+      "energy": 0.060781002044677734
+    },
+    {
+      "start": 512.0,
+      "end": 513.0,
+      "dominant_mic": 0,
+      "energy": 0.06548462063074112
+    },
+    {
+      "start": 513.0,
+      "end": 514.0,
+      "dominant_mic": 0,
+      "energy": 0.0740952119231224
+    },
+    {
+      "start": 514.0,
+      "end": 515.0,
+      "dominant_mic": 1,
+      "energy": 0.0602087564766407
+    },
+    {
+      "start": 515.0,
+      "end": 516.0,
+      "dominant_mic": 0,
+      "energy": 0.058368850499391556
+    },
+    {
+      "start": 516.0,
+      "end": 517.0,
+      "dominant_mic": 0,
+      "energy": 0.03994622454047203
+    },
+    {
+      "start": 517.0,
+      "end": 518.0,
+      "dominant_mic": 0,
+      "energy": 0.07895490527153015
+    },
+    {
+      "start": 518.0,
+      "end": 519.0,
+      "dominant_mic": 0,
+      "energy": 0.048146843910217285
+    },
+    {
+      "start": 519.0,
+      "end": 520.0,
+      "dominant_mic": 0,
+      "energy": 0.06707078963518143
+    },
+    {
+      "start": 520.0,
+      "end": 521.0,
+      "dominant_mic": 1,
+      "energy": 0.09617675840854645
+    },
+    {
+      "start": 521.0,
+      "end": 522.0,
+      "dominant_mic": 1,
+      "energy": 0.14252367615699768
+    },
+    {
+      "start": 522.0,
+      "end": 523.0,
+      "dominant_mic": 1,
+      "energy": 0.1425817757844925
+    },
+    {
+      "start": 523.0,
+      "end": 524.0,
+      "dominant_mic": 0,
+      "energy": 0.06916718184947968
+    },
+    {
+      "start": 524.0,
+      "end": 525.0,
+      "dominant_mic": 0,
+      "energy": 0.05487455055117607
+    },
+    {
+      "start": 525.0,
+      "end": 526.0,
+      "dominant_mic": 0,
+      "energy": 0.09703541547060013
+    },
+    {
+      "start": 526.0,
+      "end": 527.0,
+      "dominant_mic": 0,
+      "energy": 0.10004397481679916
+    },
+    {
+      "start": 527.0,
+      "end": 528.0,
+      "dominant_mic": 0,
+      "energy": 0.06437724083662033
+    },
+    {
+      "start": 528.0,
+      "end": 529.0,
+      "dominant_mic": 0,
+      "energy": 0.02966732159256935
+    },
+    {
+      "start": 529.0,
+      "end": 530.0,
+      "dominant_mic": 1,
+      "energy": 0.013103527948260307
+    },
+    {
+      "start": 530.0,
+      "end": 531.0,
+      "dominant_mic": 0,
+      "energy": 0.023451540619134903
+    },
+    {
+      "start": 531.0,
+      "end": 532.0,
+      "dominant_mic": 0,
+      "energy": 0.01554917637258768
+    },
+    {
+      "start": 532.0,
+      "end": 533.0,
+      "dominant_mic": 0,
+      "energy": 0.018875714391469955
+    },
+    {
+      "start": 533.0,
+      "end": 534.0,
+      "dominant_mic": 1,
+      "energy": 0.027252161875367165
+    },
+    {
+      "start": 534.0,
+      "end": 535.0,
+      "dominant_mic": 1,
+      "energy": 0.03730477765202522
+    },
+    {
+      "start": 535.0,
+      "end": 536.0,
+      "dominant_mic": 1,
+      "energy": 0.12064379453659058
+    },
+    {
+      "start": 536.0,
+      "end": 537.0,
+      "dominant_mic": 1,
+      "energy": 0.04425230622291565
+    },
+    {
+      "start": 537.0,
+      "end": 538.0,
+      "dominant_mic": 1,
+      "energy": 0.09128838777542114
+    },
+    {
+      "start": 538.0,
+      "end": 539.0,
+      "dominant_mic": 0,
+      "energy": 0.0651344582438469
+    },
+    {
+      "start": 539.0,
+      "end": 540.0,
+      "dominant_mic": 0,
+      "energy": 0.08896616101264954
+    },
+    {
+      "start": 540.0,
+      "end": 541.0,
+      "dominant_mic": 1,
+      "energy": 0.07160579413175583
+    },
+    {
+      "start": 541.0,
+      "end": 542.0,
+      "dominant_mic": 0,
+      "energy": 0.07463039457798004
+    },
+    {
+      "start": 542.0,
+      "end": 543.0,
+      "dominant_mic": 0,
+      "energy": 0.05932996794581413
+    },
+    {
+      "start": 543.0,
+      "end": 544.0,
+      "dominant_mic": 0,
+      "energy": 0.03149145469069481
+    },
+    {
+      "start": 544.0,
+      "end": 545.0,
+      "dominant_mic": 1,
+      "energy": 0.025936858728528023
+    },
+    {
+      "start": 545.0,
+      "end": 546.0,
+      "dominant_mic": 1,
+      "energy": 0.02698875404894352
+    },
+    {
+      "start": 546.0,
+      "end": 547.0,
+      "dominant_mic": 1,
+      "energy": 0.03176557272672653
+    },
+    {
+      "start": 547.0,
+      "end": 548.0,
+      "dominant_mic": 0,
+      "energy": 0.013439220376312733
+    },
+    {
+      "start": 548.0,
+      "end": 549.0,
+      "dominant_mic": 1,
+      "energy": 0.05434922128915787
+    },
+    {
+      "start": 549.0,
+      "end": 550.0,
+      "dominant_mic": 0,
+      "energy": 0.056500084698200226
+    },
+    {
+      "start": 550.0,
+      "end": 551.0,
+      "dominant_mic": 1,
+      "energy": 0.024004576727747917
+    },
+    {
+      "start": 551.0,
+      "end": 552.0,
+      "dominant_mic": 1,
+      "energy": 0.08865633606910706
+    },
+    {
+      "start": 552.0,
+      "end": 553.0,
+      "dominant_mic": 0,
+      "energy": 0.09564804285764694
+    },
+    {
+      "start": 553.0,
+      "end": 554.0,
+      "dominant_mic": 0,
+      "energy": 0.014912317506968975
+    },
+    {
+      "start": 554.0,
+      "end": 555.0,
+      "dominant_mic": 1,
+      "energy": 0.06714709103107452
+    },
+    {
+      "start": 555.0,
+      "end": 556.0,
+      "dominant_mic": 1,
+      "energy": 0.08154133707284927
+    },
+    {
+      "start": 556.0,
+      "end": 557.0,
+      "dominant_mic": 1,
+      "energy": 0.051885850727558136
+    },
+    {
+      "start": 557.0,
+      "end": 558.0,
+      "dominant_mic": 0,
+      "energy": 0.03074437566101551
+    },
+    {
+      "start": 558.0,
+      "end": 559.0,
+      "dominant_mic": 1,
+      "energy": 0.012399779632687569
+    },
+    {
+      "start": 559.0,
+      "end": 560.0,
+      "dominant_mic": 0,
+      "energy": 0.01653897576034069
+    },
+    {
+      "start": 560.0,
+      "end": 561.0,
+      "dominant_mic": 1,
+      "energy": 0.01388270128518343
+    },
+    {
+      "start": 561.0,
+      "end": 562.0,
+      "dominant_mic": 0,
+      "energy": 0.03885449096560478
+    },
+    {
+      "start": 562.0,
+      "end": 563.0,
+      "dominant_mic": 0,
+      "energy": 0.03175590559840202
+    },
+    {
+      "start": 563.0,
+      "end": 564.0,
+      "dominant_mic": 1,
+      "energy": 0.05305154621601105
+    },
+    {
+      "start": 564.0,
+      "end": 565.0,
+      "dominant_mic": 1,
+      "energy": 0.045828815549612045
+    },
+    {
+      "start": 565.0,
+      "end": 566.0,
+      "dominant_mic": 1,
+      "energy": 0.06034133583307266
+    },
+    {
+      "start": 566.0,
+      "end": 567.0,
+      "dominant_mic": 1,
+      "energy": 0.03363041952252388
+    },
+    {
+      "start": 567.0,
+      "end": 568.0,
+      "dominant_mic": 1,
+      "energy": 0.05352717265486717
+    },
+    {
+      "start": 568.0,
+      "end": 569.0,
+      "dominant_mic": 1,
+      "energy": 0.05731263384222984
+    },
+    {
+      "start": 569.0,
+      "end": 570.0,
+      "dominant_mic": 0,
+      "energy": 0.053688883781433105
+    },
+    {
+      "start": 570.0,
+      "end": 571.0,
+      "dominant_mic": 0,
+      "energy": 0.05370958894491196
+    },
+    {
+      "start": 571.0,
+      "end": 572.0,
+      "dominant_mic": 0,
+      "energy": 0.10991469770669937
+    },
+    {
+      "start": 572.0,
+      "end": 573.0,
+      "dominant_mic": 0,
+      "energy": 0.0675099566578865
+    },
+    {
+      "start": 573.0,
+      "end": 574.0,
+      "dominant_mic": 1,
+      "energy": 0.07228466868400574
+    },
+    {
+      "start": 574.0,
+      "end": 575.0,
+      "dominant_mic": 1,
+      "energy": 0.07239614427089691
+    },
+    {
+      "start": 575.0,
+      "end": 576.0,
+      "dominant_mic": 1,
+      "energy": 0.05088689923286438
+    },
+    {
+      "start": 576.0,
+      "end": 577.0,
+      "dominant_mic": 0,
+      "energy": 0.04716363176703453
+    },
+    {
+      "start": 577.0,
+      "end": 578.0,
+      "dominant_mic": 0,
+      "energy": 0.05122550204396248
+    },
+    {
+      "start": 578.0,
+      "end": 579.0,
+      "dominant_mic": 1,
+      "energy": 0.12588731944561005
+    },
+    {
+      "start": 579.0,
+      "end": 580.0,
+      "dominant_mic": 1,
+      "energy": 0.0789259672164917
+    },
+    {
+      "start": 580.0,
+      "end": 581.0,
+      "dominant_mic": 1,
+      "energy": 0.070540651679039
+    },
+    {
+      "start": 581.0,
+      "end": 582.0,
+      "dominant_mic": 1,
+      "energy": 0.045093994587659836
+    },
+    {
+      "start": 582.0,
+      "end": 583.0,
+      "dominant_mic": 1,
+      "energy": 0.11368557810783386
+    },
+    {
+      "start": 583.0,
+      "end": 584.0,
+      "dominant_mic": 0,
+      "energy": 0.15922580659389496
+    },
+    {
+      "start": 584.0,
+      "end": 585.0,
+      "dominant_mic": 0,
+      "energy": 0.10598441958427429
+    },
+    {
+      "start": 585.0,
+      "end": 586.0,
+      "dominant_mic": 0,
+      "energy": 0.07233651727437973
+    },
+    {
+      "start": 586.0,
+      "end": 587.0,
+      "dominant_mic": 0,
+      "energy": 0.07302814722061157
+    },
+    {
+      "start": 587.0,
+      "end": 588.0,
+      "dominant_mic": 0,
+      "energy": 0.18159449100494385
+    },
+    {
+      "start": 588.0,
+      "end": 589.0,
+      "dominant_mic": 0,
+      "energy": 0.08136869966983795
+    },
+    {
+      "start": 589.0,
+      "end": 590.0,
+      "dominant_mic": 0,
+      "energy": 0.0720028281211853
+    },
+    {
+      "start": 590.0,
+      "end": 591.0,
+      "dominant_mic": 1,
+      "energy": 0.05808454751968384
+    },
+    {
+      "start": 591.0,
+      "end": 592.0,
+      "dominant_mic": 1,
+      "energy": 0.16006885468959808
+    },
+    {
+      "start": 592.0,
+      "end": 593.0,
+      "dominant_mic": 1,
+      "energy": 0.06575632840394974
+    },
+    {
+      "start": 593.0,
+      "end": 594.0,
+      "dominant_mic": 0,
+      "energy": 0.021988991647958755
+    },
+    {
+      "start": 594.0,
+      "end": 595.0,
+      "dominant_mic": 0,
+      "energy": 0.04460226371884346
+    },
+    {
+      "start": 595.0,
+      "end": 596.0,
+      "dominant_mic": 1,
+      "energy": 0.038308966904878616
+    },
+    {
+      "start": 596.0,
+      "end": 597.0,
+      "dominant_mic": 0,
+      "energy": 0.06934203952550888
+    },
+    {
+      "start": 597.0,
+      "end": 598.0,
+      "dominant_mic": 0,
+      "energy": 0.08648978918790817
+    },
+    {
+      "start": 598.0,
+      "end": 599.0,
+      "dominant_mic": 0,
+      "energy": 0.05619079992175102
+    },
+    {
+      "start": 599.0,
+      "end": 600.0,
+      "dominant_mic": 0,
+      "energy": 0.05371568724513054
+    },
+    {
+      "start": 600.0,
+      "end": 601.0,
+      "dominant_mic": 0,
+      "energy": 0.04979218915104866
+    },
+    {
+      "start": 601.0,
+      "end": 602.0,
+      "dominant_mic": 1,
+      "energy": 0.024075660854578018
+    },
+    {
+      "start": 602.0,
+      "end": 603.0,
+      "dominant_mic": 0,
+      "energy": 0.06382501125335693
+    },
+    {
+      "start": 603.0,
+      "end": 604.0,
+      "dominant_mic": 0,
+      "energy": 0.09289591759443283
+    },
+    {
+      "start": 604.0,
+      "end": 605.0,
+      "dominant_mic": 0,
+      "energy": 0.04264599829912186
+    },
+    {
+      "start": 605.0,
+      "end": 606.0,
+      "dominant_mic": 0,
+      "energy": 0.09608420729637146
+    },
+    {
+      "start": 606.0,
+      "end": 607.0,
+      "dominant_mic": 0,
+      "energy": 0.0874982699751854
+    },
+    {
+      "start": 607.0,
+      "end": 608.0,
+      "dominant_mic": 1,
+      "energy": 0.060730911791324615
+    },
+    {
+      "start": 608.0,
+      "end": 609.0,
+      "dominant_mic": 1,
+      "energy": 0.09222881495952606
+    },
+    {
+      "start": 609.0,
+      "end": 610.0,
+      "dominant_mic": 1,
+      "energy": 0.034309983253479004
+    },
+    {
+      "start": 610.0,
+      "end": 611.0,
+      "dominant_mic": 1,
+      "energy": 0.04888644814491272
+    },
+    {
+      "start": 611.0,
+      "end": 612.0,
+      "dominant_mic": 1,
+      "energy": 0.05793694034218788
+    },
+    {
+      "start": 612.0,
+      "end": 613.0,
+      "dominant_mic": 1,
+      "energy": 0.053979575634002686
+    },
+    {
+      "start": 613.0,
+      "end": 614.0,
+      "dominant_mic": 1,
+      "energy": 0.060771603137254715
+    },
+    {
+      "start": 614.0,
+      "end": 615.0,
+      "dominant_mic": 0,
+      "energy": 0.061140310019254684
+    },
+    {
+      "start": 615.0,
+      "end": 616.0,
+      "dominant_mic": 1,
+      "energy": 0.06312818080186844
+    },
+    {
+      "start": 616.0,
+      "end": 617.0,
+      "dominant_mic": 0,
+      "energy": 0.09995917975902557
+    },
+    {
+      "start": 617.0,
+      "end": 618.0,
+      "dominant_mic": 1,
+      "energy": 0.06286918371915817
+    },
+    {
+      "start": 618.0,
+      "end": 619.0,
+      "dominant_mic": 1,
+      "energy": 0.06873282790184021
+    },
+    {
+      "start": 619.0,
+      "end": 620.0,
+      "dominant_mic": 1,
+      "energy": 0.06683726608753204
+    },
+    {
+      "start": 620.0,
+      "end": 621.0,
+      "dominant_mic": 0,
+      "energy": 0.0849253386259079
+    },
+    {
+      "start": 621.0,
+      "end": 622.0,
+      "dominant_mic": 0,
+      "energy": 0.1470404863357544
+    },
+    {
+      "start": 622.0,
+      "end": 623.0,
+      "dominant_mic": 0,
+      "energy": 0.09175514429807663
+    },
+    {
+      "start": 623.0,
+      "end": 624.0,
+      "dominant_mic": 0,
+      "energy": 0.10263295471668243
+    },
+    {
+      "start": 624.0,
+      "end": 625.0,
+      "dominant_mic": 1,
+      "energy": 0.04822907969355583
+    },
+    {
+      "start": 625.0,
+      "end": 626.0,
+      "dominant_mic": 0,
+      "energy": 0.08745463192462921
+    },
+    {
+      "start": 626.0,
+      "end": 627.0,
+      "dominant_mic": 0,
+      "energy": 0.10525230318307877
+    },
+    {
+      "start": 627.0,
+      "end": 628.0,
+      "dominant_mic": 0,
+      "energy": 0.04969798028469086
+    },
+    {
+      "start": 628.0,
+      "end": 629.0,
+      "dominant_mic": 0,
+      "energy": 0.08847146481275558
+    },
+    {
+      "start": 629.0,
+      "end": 630.0,
+      "dominant_mic": 0,
+      "energy": 0.10717538744211197
+    },
+    {
+      "start": 630.0,
+      "end": 631.0,
+      "dominant_mic": 0,
+      "energy": 0.07524651288986206
+    },
+    {
+      "start": 631.0,
+      "end": 632.0,
+      "dominant_mic": 0,
+      "energy": 0.04130183532834053
+    },
+    {
+      "start": 632.0,
+      "end": 633.0,
+      "dominant_mic": 0,
+      "energy": 0.07889244705438614
+    },
+    {
+      "start": 633.0,
+      "end": 634.0,
+      "dominant_mic": 0,
+      "energy": 0.03012782521545887
+    },
+    {
+      "start": 634.0,
+      "end": 635.0,
+      "dominant_mic": 1,
+      "energy": 0.021708043292164803
+    },
+    {
+      "start": 635.0,
+      "end": 636.0,
+      "dominant_mic": 1,
+      "energy": 0.018725639209151268
+    },
+    {
+      "start": 636.0,
+      "end": 637.0,
+      "dominant_mic": 0,
+      "energy": 0.060915056616067886
+    },
+    {
+      "start": 637.0,
+      "end": 638.0,
+      "dominant_mic": 1,
+      "energy": 0.09543263167142868
+    },
+    {
+      "start": 638.0,
+      "end": 639.0,
+      "dominant_mic": 1,
+      "energy": 0.10163190960884094
+    },
+    {
+      "start": 639.0,
+      "end": 640.0,
+      "dominant_mic": 1,
+      "energy": 0.1242377907037735
+    },
+    {
+      "start": 640.0,
+      "end": 641.0,
+      "dominant_mic": 0,
+      "energy": 0.16486787796020508
+    },
+    {
+      "start": 641.0,
+      "end": 642.0,
+      "dominant_mic": 0,
+      "energy": 0.11221439391374588
+    },
+    {
+      "start": 642.0,
+      "end": 643.0,
+      "dominant_mic": 1,
+      "energy": 0.07673479616641998
+    },
+    {
+      "start": 643.0,
+      "end": 644.0,
+      "dominant_mic": 1,
+      "energy": 0.045827437192201614
+    },
+    {
+      "start": 644.0,
+      "end": 645.0,
+      "dominant_mic": 1,
+      "energy": 0.061442818492650986
+    },
+    {
+      "start": 645.0,
+      "end": 646.0,
+      "dominant_mic": 1,
+      "energy": 0.04610676318407059
+    },
+    {
+      "start": 646.0,
+      "end": 647.0,
+      "dominant_mic": 0,
+      "energy": 0.07950034737586975
+    },
+    {
+      "start": 647.0,
+      "end": 648.0,
+      "dominant_mic": 0,
+      "energy": 0.046758536249399185
+    },
+    {
+      "start": 648.0,
+      "end": 649.0,
+      "dominant_mic": 1,
+      "energy": 0.06045282259583473
+    },
+    {
+      "start": 649.0,
+      "end": 650.0,
+      "dominant_mic": 1,
+      "energy": 0.028095318004488945
+    },
+    {
+      "start": 650.0,
+      "end": 651.0,
+      "dominant_mic": 0,
+      "energy": 0.09196072071790695
+    },
+    {
+      "start": 651.0,
+      "end": 652.0,
+      "dominant_mic": 0,
+      "energy": 0.0734347403049469
+    },
+    {
+      "start": 652.0,
+      "end": 653.0,
+      "dominant_mic": 0,
+      "energy": 0.04381728544831276
+    },
+    {
+      "start": 653.0,
+      "end": 654.0,
+      "dominant_mic": 0,
+      "energy": 0.03495355322957039
+    },
+    {
+      "start": 654.0,
+      "end": 655.0,
+      "dominant_mic": 0,
+      "energy": 0.06203771010041237
+    },
+    {
+      "start": 655.0,
+      "end": 656.0,
+      "dominant_mic": 0,
+      "energy": 0.06952729821205139
+    },
+    {
+      "start": 656.0,
+      "end": 657.0,
+      "dominant_mic": 0,
+      "energy": 0.12986740469932556
+    },
+    {
+      "start": 657.0,
+      "end": 658.0,
+      "dominant_mic": 0,
+      "energy": 0.1013367623090744
+    },
+    {
+      "start": 658.0,
+      "end": 659.0,
+      "dominant_mic": 1,
+      "energy": 0.07818945497274399
+    },
+    {
+      "start": 659.0,
+      "end": 660.0,
+      "dominant_mic": 0,
+      "energy": 0.12350762635469437
+    },
+    {
+      "start": 660.0,
+      "end": 661.0,
+      "dominant_mic": 1,
+      "energy": 0.13868814706802368
+    },
+    {
+      "start": 661.0,
+      "end": 662.0,
+      "dominant_mic": 0,
+      "energy": 0.11565414816141129
+    },
+    {
+      "start": 662.0,
+      "end": 663.0,
+      "dominant_mic": 0,
+      "energy": 0.06458334624767303
+    },
+    {
+      "start": 663.0,
+      "end": 664.0,
+      "dominant_mic": 0,
+      "energy": 0.06599164009094238
+    },
+    {
+      "start": 664.0,
+      "end": 665.0,
+      "dominant_mic": 0,
+      "energy": 0.06780437380075455
+    },
+    {
+      "start": 665.0,
+      "end": 666.0,
+      "dominant_mic": 0,
+      "energy": 0.05658711493015289
+    },
+    {
+      "start": 666.0,
+      "end": 667.0,
+      "dominant_mic": 0,
+      "energy": 0.05533479154109955
+    },
+    {
+      "start": 667.0,
+      "end": 668.0,
+      "dominant_mic": 0,
+      "energy": 0.14905788004398346
+    },
+    {
+      "start": 668.0,
+      "end": 669.0,
+      "dominant_mic": 0,
+      "energy": 0.12381314486265182
+    },
+    {
+      "start": 669.0,
+      "end": 670.0,
+      "dominant_mic": 0,
+      "energy": 0.07443790137767792
+    },
+    {
+      "start": 670.0,
+      "end": 671.0,
+      "dominant_mic": 0,
+      "energy": 0.06322678178548813
+    },
+    {
+      "start": 671.0,
+      "end": 672.0,
+      "dominant_mic": 0,
+      "energy": 0.0768355131149292
+    },
+    {
+      "start": 672.0,
+      "end": 673.0,
+      "dominant_mic": 1,
+      "energy": 0.01800728589296341
+    },
+    {
+      "start": 673.0,
+      "end": 674.0,
+      "dominant_mic": 0,
+      "energy": 0.10972290486097336
+    },
+    {
+      "start": 674.0,
+      "end": 675.0,
+      "dominant_mic": 0,
+      "energy": 0.05403057113289833
+    },
+    {
+      "start": 675.0,
+      "end": 676.0,
+      "dominant_mic": 0,
+      "energy": 0.04500523582100868
+    },
+    {
+      "start": 676.0,
+      "end": 677.0,
+      "dominant_mic": 0,
+      "energy": 0.051500726491212845
+    },
+    {
+      "start": 677.0,
+      "end": 678.0,
+      "dominant_mic": 0,
+      "energy": 0.03839627280831337
+    },
+    {
+      "start": 678.0,
+      "end": 679.0,
+      "dominant_mic": 1,
+      "energy": 0.037514179944992065
+    },
+    {
+      "start": 679.0,
+      "end": 680.0,
+      "dominant_mic": 1,
+      "energy": 0.11052843183279037
+    },
+    {
+      "start": 680.0,
+      "end": 681.0,
+      "dominant_mic": 0,
+      "energy": 0.04053747281432152
+    },
+    {
+      "start": 681.0,
+      "end": 682.0,
+      "dominant_mic": 1,
+      "energy": 0.04202790930867195
+    },
+    {
+      "start": 682.0,
+      "end": 683.0,
+      "dominant_mic": 0,
+      "energy": 0.03649427369236946
+    },
+    {
+      "start": 683.0,
+      "end": 684.0,
+      "dominant_mic": 0,
+      "energy": 0.06961381435394287
+    },
+    {
+      "start": 684.0,
+      "end": 685.0,
+      "dominant_mic": 1,
+      "energy": 0.0531436912715435
+    },
+    {
+      "start": 685.0,
+      "end": 686.0,
+      "dominant_mic": 0,
+      "energy": 0.10677730292081833
+    },
+    {
+      "start": 686.0,
+      "end": 687.0,
+      "dominant_mic": 1,
+      "energy": 0.0707499086856842
+    },
+    {
+      "start": 687.0,
+      "end": 688.0,
+      "dominant_mic": 0,
+      "energy": 0.16335426270961761
+    },
+    {
+      "start": 688.0,
+      "end": 689.0,
+      "dominant_mic": 0,
+      "energy": 0.12866629660129547
+    },
+    {
+      "start": 689.0,
+      "end": 690.0,
+      "dominant_mic": 0,
+      "energy": 0.07380890846252441
+    },
+    {
+      "start": 690.0,
+      "end": 691.0,
+      "dominant_mic": 0,
+      "energy": 0.06997613608837128
+    },
+    {
+      "start": 691.0,
+      "end": 692.0,
+      "dominant_mic": 0,
+      "energy": 0.0890560895204544
+    },
+    {
+      "start": 692.0,
+      "end": 693.0,
+      "dominant_mic": 0,
+      "energy": 0.11033140122890472
+    },
+    {
+      "start": 693.0,
+      "end": 694.0,
+      "dominant_mic": 0,
+      "energy": 0.10411521792411804
+    },
+    {
+      "start": 694.0,
+      "end": 695.0,
+      "dominant_mic": 1,
+      "energy": 0.07553745806217194
+    },
+    {
+      "start": 695.0,
+      "end": 696.0,
+      "dominant_mic": 1,
+      "energy": 0.05425291508436203
+    },
+    {
+      "start": 696.0,
+      "end": 697.0,
+      "dominant_mic": 1,
+      "energy": 0.051412031054496765
+    },
+    {
+      "start": 697.0,
+      "end": 698.0,
+      "dominant_mic": 1,
+      "energy": 0.08595943450927734
+    },
+    {
+      "start": 698.0,
+      "end": 699.0,
+      "dominant_mic": 1,
+      "energy": 0.05651140585541725
+    },
+    {
+      "start": 699.0,
+      "end": 700.0,
+      "dominant_mic": 1,
+      "energy": 0.06655735522508621
+    },
+    {
+      "start": 700.0,
+      "end": 701.0,
+      "dominant_mic": 0,
+      "energy": 0.06345468759536743
+    },
+    {
+      "start": 701.0,
+      "end": 702.0,
+      "dominant_mic": 1,
+      "energy": 0.10792984813451767
+    },
+    {
+      "start": 702.0,
+      "end": 703.0,
+      "dominant_mic": 0,
+      "energy": 0.06628593057394028
+    },
+    {
+      "start": 703.0,
+      "end": 704.0,
+      "dominant_mic": 1,
+      "energy": 0.05396741256117821
+    },
+    {
+      "start": 704.0,
+      "end": 705.0,
+      "dominant_mic": 0,
+      "energy": 0.06483572721481323
+    },
+    {
+      "start": 705.0,
+      "end": 706.0,
+      "dominant_mic": 0,
+      "energy": 0.05415356159210205
+    },
+    {
+      "start": 706.0,
+      "end": 707.0,
+      "dominant_mic": 1,
+      "energy": 0.10864945501089096
+    },
+    {
+      "start": 707.0,
+      "end": 708.0,
+      "dominant_mic": 0,
+      "energy": 0.05958537384867668
+    },
+    {
+      "start": 708.0,
+      "end": 709.0,
+      "dominant_mic": 0,
+      "energy": 0.05269327759742737
+    },
+    {
+      "start": 709.0,
+      "end": 710.0,
+      "dominant_mic": 0,
+      "energy": 0.06106429174542427
+    },
+    {
+      "start": 710.0,
+      "end": 711.0,
+      "dominant_mic": 0,
+      "energy": 0.13322657346725464
+    },
+    {
+      "start": 711.0,
+      "end": 712.0,
+      "dominant_mic": 0,
+      "energy": 0.06360244005918503
+    },
+    {
+      "start": 712.0,
+      "end": 713.0,
+      "dominant_mic": 0,
+      "energy": 0.034131862223148346
+    },
+    {
+      "start": 713.0,
+      "end": 714.0,
+      "dominant_mic": 0,
+      "energy": 0.0386250801384449
+    },
+    {
+      "start": 714.0,
+      "end": 715.0,
+      "dominant_mic": 1,
+      "energy": 0.03530935198068619
+    },
+    {
+      "start": 715.0,
+      "end": 716.0,
+      "dominant_mic": 1,
+      "energy": 0.025688011199235916
+    },
+    {
+      "start": 716.0,
+      "end": 717.0,
+      "dominant_mic": 0,
+      "energy": 0.018157804384827614
+    },
+    {
+      "start": 717.0,
+      "end": 718.0,
+      "dominant_mic": 0,
+      "energy": 0.01775657758116722
+    },
+    {
+      "start": 718.0,
+      "end": 719.0,
+      "dominant_mic": 1,
+      "energy": 0.017303243279457092
+    },
+    {
+      "start": 719.0,
+      "end": 720.0,
+      "dominant_mic": 1,
+      "energy": 0.01483224332332611
+    },
+    {
+      "start": 720.0,
+      "end": 721.0,
+      "dominant_mic": 0,
+      "energy": 0.08194190263748169
+    },
+    {
+      "start": 721.0,
+      "end": 722.0,
+      "dominant_mic": 0,
+      "energy": 0.0418403185904026
+    },
+    {
+      "start": 722.0,
+      "end": 723.0,
+      "dominant_mic": 0,
+      "energy": 0.024285707622766495
+    },
+    {
+      "start": 723.0,
+      "end": 724.0,
+      "dominant_mic": 0,
+      "energy": 0.035677775740623474
+    },
+    {
+      "start": 724.0,
+      "end": 725.0,
+      "dominant_mic": 0,
+      "energy": 0.019350344315171242
+    },
+    {
+      "start": 725.0,
+      "end": 726.0,
+      "dominant_mic": 1,
+      "energy": 0.04007619991898537
+    },
+    {
+      "start": 726.0,
+      "end": 727.0,
+      "dominant_mic": 1,
+      "energy": 0.09307857602834702
+    },
+    {
+      "start": 727.0,
+      "end": 728.0,
+      "dominant_mic": 0,
+      "energy": 0.05487464740872383
+    },
+    {
+      "start": 728.0,
+      "end": 729.0,
+      "dominant_mic": 1,
+      "energy": 0.13600154221057892
+    },
+    {
+      "start": 729.0,
+      "end": 730.0,
+      "dominant_mic": 1,
+      "energy": 0.10833390057086945
+    },
+    {
+      "start": 730.0,
+      "end": 731.0,
+      "dominant_mic": 1,
+      "energy": 0.11788038909435272
+    },
+    {
+      "start": 731.0,
+      "end": 732.0,
+      "dominant_mic": 1,
+      "energy": 0.0645715594291687
+    },
+    {
+      "start": 732.0,
+      "end": 733.0,
+      "dominant_mic": 1,
+      "energy": 0.07663378864526749
+    },
+    {
+      "start": 733.0,
+      "end": 734.0,
+      "dominant_mic": 0,
+      "energy": 0.04336250573396683
+    },
+    {
+      "start": 734.0,
+      "end": 735.0,
+      "dominant_mic": 0,
+      "energy": 0.041915442794561386
+    },
+    {
+      "start": 735.0,
+      "end": 736.0,
+      "dominant_mic": 0,
+      "energy": 0.09333966672420502
+    },
+    {
+      "start": 736.0,
+      "end": 737.0,
+      "dominant_mic": 1,
+      "energy": 0.05152548849582672
+    },
+    {
+      "start": 737.0,
+      "end": 738.0,
+      "dominant_mic": 0,
+      "energy": 0.06980879604816437
+    },
+    {
+      "start": 738.0,
+      "end": 739.0,
+      "dominant_mic": 0,
+      "energy": 0.06873167306184769
+    },
+    {
+      "start": 739.0,
+      "end": 740.0,
+      "dominant_mic": 1,
+      "energy": 0.06549105048179626
+    },
+    {
+      "start": 740.0,
+      "end": 741.0,
+      "dominant_mic": 0,
+      "energy": 0.04014163464307785
+    },
+    {
+      "start": 741.0,
+      "end": 742.0,
+      "dominant_mic": 1,
+      "energy": 0.052554648369550705
+    },
+    {
+      "start": 742.0,
+      "end": 743.0,
+      "dominant_mic": 0,
+      "energy": 0.12011080980300903
+    },
+    {
+      "start": 743.0,
+      "end": 744.0,
+      "dominant_mic": 0,
+      "energy": 0.10984344035387039
+    },
+    {
+      "start": 744.0,
+      "end": 745.0,
+      "dominant_mic": 0,
+      "energy": 0.10545510053634644
+    },
+    {
+      "start": 745.0,
+      "end": 746.0,
+      "dominant_mic": 0,
+      "energy": 0.050973787903785706
+    },
+    {
+      "start": 746.0,
+      "end": 747.0,
+      "dominant_mic": 0,
+      "energy": 0.10839781165122986
+    },
+    {
+      "start": 747.0,
+      "end": 748.0,
+      "dominant_mic": 0,
+      "energy": 0.11346128582954407
+    },
+    {
+      "start": 748.0,
+      "end": 749.0,
+      "dominant_mic": 1,
+      "energy": 0.12227240204811096
+    },
+    {
+      "start": 749.0,
+      "end": 750.0,
+      "dominant_mic": 0,
+      "energy": 0.09175282716751099
+    },
+    {
+      "start": 750.0,
+      "end": 751.0,
+      "dominant_mic": 0,
+      "energy": 0.04371816664934158
+    },
+    {
+      "start": 751.0,
+      "end": 752.0,
+      "dominant_mic": 1,
+      "energy": 0.048910871148109436
+    },
+    {
+      "start": 752.0,
+      "end": 753.0,
+      "dominant_mic": 1,
+      "energy": 0.06029288470745087
+    },
+    {
+      "start": 753.0,
+      "end": 754.0,
+      "dominant_mic": 0,
+      "energy": 0.08318562805652618
+    },
+    {
+      "start": 754.0,
+      "end": 755.0,
+      "dominant_mic": 0,
+      "energy": 0.040054801851511
+    },
+    {
+      "start": 755.0,
+      "end": 756.0,
+      "dominant_mic": 0,
+      "energy": 0.08217444270849228
+    },
+    {
+      "start": 756.0,
+      "end": 757.0,
+      "dominant_mic": 0,
+      "energy": 0.08406087756156921
+    },
+    {
+      "start": 757.0,
+      "end": 758.0,
+      "dominant_mic": 0,
+      "energy": 0.0755019411444664
+    },
+    {
+      "start": 758.0,
+      "end": 759.0,
+      "dominant_mic": 1,
+      "energy": 0.05170096457004547
+    },
+    {
+      "start": 759.0,
+      "end": 760.0,
+      "dominant_mic": 1,
+      "energy": 0.03991076722741127
+    },
+    {
+      "start": 760.0,
+      "end": 761.0,
+      "dominant_mic": 0,
+      "energy": 0.05153921991586685
+    },
+    {
+      "start": 761.0,
+      "end": 762.0,
+      "dominant_mic": 0,
+      "energy": 0.07725396752357483
+    },
+    {
+      "start": 762.0,
+      "end": 763.0,
+      "dominant_mic": 0,
+      "energy": 0.06173381209373474
+    },
+    {
+      "start": 763.0,
+      "end": 764.0,
+      "dominant_mic": 1,
+      "energy": 0.03876541554927826
+    },
+    {
+      "start": 764.0,
+      "end": 765.0,
+      "dominant_mic": 0,
+      "energy": 0.08086217194795609
+    },
+    {
+      "start": 765.0,
+      "end": 766.0,
+      "dominant_mic": 0,
+      "energy": 0.02906562015414238
+    },
+    {
+      "start": 766.0,
+      "end": 767.0,
+      "dominant_mic": 0,
+      "energy": 0.02565201185643673
+    },
+    {
+      "start": 767.0,
+      "end": 768.0,
+      "dominant_mic": 0,
+      "energy": 0.0440467931330204
+    },
+    {
+      "start": 768.0,
+      "end": 769.0,
+      "dominant_mic": 1,
+      "energy": 0.12531162798404694
+    },
+    {
+      "start": 769.0,
+      "end": 770.0,
+      "dominant_mic": 0,
+      "energy": 0.07905112206935883
+    },
+    {
+      "start": 770.0,
+      "end": 771.0,
+      "dominant_mic": 1,
+      "energy": 0.06245464086532593
+    },
+    {
+      "start": 771.0,
+      "end": 772.0,
+      "dominant_mic": 1,
+      "energy": 0.06850552558898926
+    },
+    {
+      "start": 772.0,
+      "end": 773.0,
+      "dominant_mic": 1,
+      "energy": 0.05790519341826439
+    },
+    {
+      "start": 773.0,
+      "end": 774.0,
+      "dominant_mic": 1,
+      "energy": 0.06868575513362885
+    },
+    {
+      "start": 774.0,
+      "end": 775.0,
+      "dominant_mic": 1,
+      "energy": 0.0392102375626564
+    },
+    {
+      "start": 775.0,
+      "end": 776.0,
+      "dominant_mic": 1,
+      "energy": 0.04493597522377968
+    },
+    {
+      "start": 776.0,
+      "end": 777.0,
+      "dominant_mic": 0,
+      "energy": 0.05001280456781387
+    },
+    {
+      "start": 777.0,
+      "end": 778.0,
+      "dominant_mic": 1,
+      "energy": 0.0849829837679863
+    },
+    {
+      "start": 778.0,
+      "end": 779.0,
+      "dominant_mic": 1,
+      "energy": 0.07765164971351624
+    },
+    {
+      "start": 779.0,
+      "end": 780.0,
+      "dominant_mic": 0,
+      "energy": 0.088775634765625
+    },
+    {
+      "start": 780.0,
+      "end": 781.0,
+      "dominant_mic": 1,
+      "energy": 0.03097684681415558
+    },
+    {
+      "start": 781.0,
+      "end": 782.0,
+      "dominant_mic": 1,
+      "energy": 0.06603311747312546
+    },
+    {
+      "start": 782.0,
+      "end": 783.0,
+      "dominant_mic": 0,
+      "energy": 0.02414219081401825
+    },
+    {
+      "start": 783.0,
+      "end": 784.0,
+      "dominant_mic": 1,
+      "energy": 0.04450095444917679
+    },
+    {
+      "start": 784.0,
+      "end": 785.0,
+      "dominant_mic": 0,
+      "energy": 0.06610973924398422
+    },
+    {
+      "start": 785.0,
+      "end": 786.0,
+      "dominant_mic": 1,
+      "energy": 0.050237737596035004
+    },
+    {
+      "start": 786.0,
+      "end": 787.0,
+      "dominant_mic": 0,
+      "energy": 0.021865233778953552
+    },
+    {
+      "start": 787.0,
+      "end": 788.0,
+      "dominant_mic": 0,
+      "energy": 0.04296073317527771
+    },
+    {
+      "start": 788.0,
+      "end": 789.0,
+      "dominant_mic": 0,
+      "energy": 0.031598012894392014
+    },
+    {
+      "start": 789.0,
+      "end": 790.0,
+      "dominant_mic": 0,
+      "energy": 0.040632642805576324
+    },
+    {
+      "start": 790.0,
+      "end": 791.0,
+      "dominant_mic": 0,
+      "energy": 0.03783328831195831
+    },
+    {
+      "start": 791.0,
+      "end": 792.0,
+      "dominant_mic": 0,
+      "energy": 0.045479316264390945
+    },
+    {
+      "start": 792.0,
+      "end": 793.0,
+      "dominant_mic": 0,
+      "energy": 0.08031053841114044
+    },
+    {
+      "start": 793.0,
+      "end": 794.0,
+      "dominant_mic": 0,
+      "energy": 0.04194898530840874
+    },
+    {
+      "start": 794.0,
+      "end": 795.0,
+      "dominant_mic": 0,
+      "energy": 0.09170647710561752
+    },
+    {
+      "start": 795.0,
+      "end": 796.0,
+      "dominant_mic": 0,
+      "energy": 0.0811777338385582
+    },
+    {
+      "start": 796.0,
+      "end": 797.0,
+      "dominant_mic": 0,
+      "energy": 0.05835450813174248
+    },
+    {
+      "start": 797.0,
+      "end": 798.0,
+      "dominant_mic": 0,
+      "energy": 0.06555474549531937
+    },
+    {
+      "start": 798.0,
+      "end": 799.0,
+      "dominant_mic": 0,
+      "energy": 0.10492447018623352
+    },
+    {
+      "start": 799.0,
+      "end": 800.0,
+      "dominant_mic": 0,
+      "energy": 0.061315085738897324
+    },
+    {
+      "start": 800.0,
+      "end": 801.0,
+      "dominant_mic": 0,
+      "energy": 0.04061039164662361
+    },
+    {
+      "start": 801.0,
+      "end": 802.0,
+      "dominant_mic": 1,
+      "energy": 0.054381683468818665
+    },
+    {
+      "start": 802.0,
+      "end": 803.0,
+      "dominant_mic": 1,
+      "energy": 0.038020193576812744
+    },
+    {
+      "start": 803.0,
+      "end": 804.0,
+      "dominant_mic": 1,
+      "energy": 0.10205747187137604
+    },
+    {
+      "start": 804.0,
+      "end": 805.0,
+      "dominant_mic": 1,
+      "energy": 0.06667360663414001
+    },
+    {
+      "start": 805.0,
+      "end": 806.0,
+      "dominant_mic": 1,
+      "energy": 0.12931960821151733
+    },
+    {
+      "start": 806.0,
+      "end": 807.0,
+      "dominant_mic": 1,
+      "energy": 0.11751256883144379
+    },
+    {
+      "start": 807.0,
+      "end": 808.0,
+      "dominant_mic": 0,
+      "energy": 0.08495744317770004
+    },
+    {
+      "start": 808.0,
+      "end": 809.0,
+      "dominant_mic": 0,
+      "energy": 0.055705711245536804
+    },
+    {
+      "start": 809.0,
+      "end": 810.0,
+      "dominant_mic": 0,
+      "energy": 0.054123952984809875
+    },
+    {
+      "start": 810.0,
+      "end": 811.0,
+      "dominant_mic": 1,
+      "energy": 0.041122302412986755
+    },
+    {
+      "start": 811.0,
+      "end": 812.0,
+      "dominant_mic": 1,
+      "energy": 0.051851749420166016
+    },
+    {
+      "start": 812.0,
+      "end": 813.0,
+      "dominant_mic": 0,
+      "energy": 0.08424471318721771
+    },
+    {
+      "start": 813.0,
+      "end": 814.0,
+      "dominant_mic": 1,
+      "energy": 0.11586198955774307
+    },
+    {
+      "start": 814.0,
+      "end": 815.0,
+      "dominant_mic": 1,
+      "energy": 0.12302160263061523
+    },
+    {
+      "start": 815.0,
+      "end": 816.0,
+      "dominant_mic": 1,
+      "energy": 0.09832272678613663
+    },
+    {
+      "start": 816.0,
+      "end": 817.0,
+      "dominant_mic": 1,
+      "energy": 0.09536933898925781
+    },
+    {
+      "start": 817.0,
+      "end": 818.0,
+      "dominant_mic": 1,
+      "energy": 0.10404691845178604
+    },
+    {
+      "start": 818.0,
+      "end": 819.0,
+      "dominant_mic": 1,
+      "energy": 0.11817380785942078
+    },
+    {
+      "start": 819.0,
+      "end": 820.0,
+      "dominant_mic": 1,
+      "energy": 0.04886206239461899
+    },
+    {
+      "start": 820.0,
+      "end": 821.0,
+      "dominant_mic": 1,
+      "energy": 0.056847818195819855
+    },
+    {
+      "start": 821.0,
+      "end": 822.0,
+      "dominant_mic": 1,
+      "energy": 0.03722719848155975
+    },
+    {
+      "start": 822.0,
+      "end": 823.0,
+      "dominant_mic": 0,
+      "energy": 0.04299439489841461
+    },
+    {
+      "start": 823.0,
+      "end": 824.0,
+      "dominant_mic": 0,
+      "energy": 0.04282112792134285
+    },
+    {
+      "start": 824.0,
+      "end": 825.0,
+      "dominant_mic": 1,
+      "energy": 0.16177798807621002
+    },
+    {
+      "start": 825.0,
+      "end": 826.0,
+      "dominant_mic": 0,
+      "energy": 0.0792631134390831
+    },
+    {
+      "start": 826.0,
+      "end": 827.0,
+      "dominant_mic": 1,
+      "energy": 0.08541283756494522
+    },
+    {
+      "start": 827.0,
+      "end": 828.0,
+      "dominant_mic": 1,
+      "energy": 0.2764032781124115
+    },
+    {
+      "start": 828.0,
+      "end": 829.0,
+      "dominant_mic": 1,
+      "energy": 0.11522737890481949
+    },
+    {
+      "start": 829.0,
+      "end": 830.0,
+      "dominant_mic": 1,
+      "energy": 0.083145372569561
+    },
+    {
+      "start": 830.0,
+      "end": 831.0,
+      "dominant_mic": 1,
+      "energy": 0.02674989402294159
+    },
+    {
+      "start": 831.0,
+      "end": 832.0,
+      "dominant_mic": 1,
+      "energy": 0.06208287179470062
+    },
+    {
+      "start": 832.0,
+      "end": 833.0,
+      "dominant_mic": 0,
+      "energy": 0.018754523247480392
+    },
+    {
+      "start": 833.0,
+      "end": 834.0,
+      "dominant_mic": 1,
+      "energy": 0.010440248064696789
+    },
+    {
+      "start": 834.0,
+      "end": 835.0,
+      "dominant_mic": 0,
+      "energy": 0.03963306173682213
+    },
+    {
+      "start": 835.0,
+      "end": 836.0,
+      "dominant_mic": 1,
+      "energy": 0.01751013658940792
+    },
+    {
+      "start": 836.0,
+      "end": 837.0,
+      "dominant_mic": 0,
+      "energy": 0.007808930706232786
+    },
+    {
+      "start": 837.0,
+      "end": 838.0,
+      "dominant_mic": 0,
+      "energy": 0.0091886967420578
+    },
+    {
+      "start": 838.0,
+      "end": 839.0,
+      "dominant_mic": 0,
+      "energy": 0.013005570508539677
+    },
+    {
+      "start": 839.0,
+      "end": 840.0,
+      "dominant_mic": 1,
+      "energy": 0.03869239240884781
+    },
+    {
+      "start": 840.0,
+      "end": 841.0,
+      "dominant_mic": 1,
+      "energy": 0.0753922238945961
+    },
+    {
+      "start": 841.0,
+      "end": 842.0,
+      "dominant_mic": 0,
+      "energy": 0.04612883925437927
+    },
+    {
+      "start": 842.0,
+      "end": 843.0,
+      "dominant_mic": 1,
+      "energy": 0.04272201657295227
+    },
+    {
+      "start": 843.0,
+      "end": 844.0,
+      "dominant_mic": 0,
+      "energy": 0.07570095360279083
+    },
+    {
+      "start": 844.0,
+      "end": 845.0,
+      "dominant_mic": 0,
+      "energy": 0.07859597355127335
+    },
+    {
+      "start": 845.0,
+      "end": 846.0,
+      "dominant_mic": 0,
+      "energy": 0.041051220148801804
+    },
+    {
+      "start": 846.0,
+      "end": 847.0,
+      "dominant_mic": 0,
+      "energy": 0.1546909362077713
+    },
+    {
+      "start": 847.0,
+      "end": 848.0,
+      "dominant_mic": 0,
+      "energy": 0.1807871013879776
+    },
+    {
+      "start": 848.0,
+      "end": 849.0,
+      "dominant_mic": 0,
+      "energy": 0.16005976498126984
+    },
+    {
+      "start": 849.0,
+      "end": 850.0,
+      "dominant_mic": 0,
+      "energy": 0.050366148352622986
+    },
+    {
+      "start": 850.0,
+      "end": 851.0,
+      "dominant_mic": 0,
+      "energy": 0.06118858978152275
+    },
+    {
+      "start": 851.0,
+      "end": 852.0,
+      "dominant_mic": 0,
+      "energy": 0.04094115272164345
+    },
+    {
+      "start": 852.0,
+      "end": 853.0,
+      "dominant_mic": 1,
+      "energy": 0.06845761090517044
+    },
+    {
+      "start": 853.0,
+      "end": 854.0,
+      "dominant_mic": 0,
+      "energy": 0.05558551847934723
+    },
+    {
+      "start": 854.0,
+      "end": 855.0,
+      "dominant_mic": 0,
+      "energy": 0.029923759400844574
+    },
+    {
+      "start": 855.0,
+      "end": 856.0,
+      "dominant_mic": 1,
+      "energy": 0.1139039397239685
+    },
+    {
+      "start": 856.0,
+      "end": 857.0,
+      "dominant_mic": 1,
+      "energy": 0.24695970118045807
+    },
+    {
+      "start": 857.0,
+      "end": 858.0,
+      "dominant_mic": 1,
+      "energy": 0.08638785779476166
+    },
+    {
+      "start": 858.0,
+      "end": 859.0,
+      "dominant_mic": 0,
+      "energy": 0.09887237101793289
+    },
+    {
+      "start": 859.0,
+      "end": 860.0,
+      "dominant_mic": 0,
+      "energy": 0.13854432106018066
+    },
+    {
+      "start": 860.0,
+      "end": 861.0,
+      "dominant_mic": 0,
+      "energy": 0.12307097017765045
+    },
+    {
+      "start": 861.0,
+      "end": 862.0,
+      "dominant_mic": 0,
+      "energy": 0.10290088504552841
+    },
+    {
+      "start": 862.0,
+      "end": 863.0,
+      "dominant_mic": 1,
+      "energy": 0.08466620743274689
+    },
+    {
+      "start": 863.0,
+      "end": 864.0,
+      "dominant_mic": 0,
+      "energy": 0.07642331719398499
+    },
+    {
+      "start": 864.0,
+      "end": 865.0,
+      "dominant_mic": 0,
+      "energy": 0.11092225462198257
+    },
+    {
+      "start": 865.0,
+      "end": 866.0,
+      "dominant_mic": 0,
+      "energy": 0.1249847486615181
+    },
+    {
+      "start": 866.0,
+      "end": 867.0,
+      "dominant_mic": 1,
+      "energy": 0.06353598833084106
+    },
+    {
+      "start": 867.0,
+      "end": 868.0,
+      "dominant_mic": 0,
+      "energy": 0.05386313050985336
+    },
+    {
+      "start": 868.0,
+      "end": 869.0,
+      "dominant_mic": 0,
+      "energy": 0.054884590208530426
+    },
+    {
+      "start": 869.0,
+      "end": 870.0,
+      "dominant_mic": 0,
+      "energy": 0.05135094374418259
+    },
+    {
+      "start": 870.0,
+      "end": 871.0,
+      "dominant_mic": 0,
+      "energy": 0.07789511233568192
+    },
+    {
+      "start": 871.0,
+      "end": 872.0,
+      "dominant_mic": 0,
+      "energy": 0.06146647781133652
+    },
+    {
+      "start": 872.0,
+      "end": 873.0,
+      "dominant_mic": 0,
+      "energy": 0.07223273813724518
+    },
+    {
+      "start": 873.0,
+      "end": 874.0,
+      "dominant_mic": 0,
+      "energy": 0.09717845171689987
+    },
+    {
+      "start": 874.0,
+      "end": 875.0,
+      "dominant_mic": 1,
+      "energy": 0.08632968366146088
+    },
+    {
+      "start": 875.0,
+      "end": 876.0,
+      "dominant_mic": 0,
+      "energy": 0.09911944717168808
+    },
+    {
+      "start": 876.0,
+      "end": 877.0,
+      "dominant_mic": 0,
+      "energy": 0.19428129494190216
+    },
+    {
+      "start": 877.0,
+      "end": 878.0,
+      "dominant_mic": 0,
+      "energy": 0.05518602207303047
+    },
+    {
+      "start": 878.0,
+      "end": 879.0,
+      "dominant_mic": 0,
+      "energy": 0.047366753220558167
+    },
+    {
+      "start": 879.0,
+      "end": 880.0,
+      "dominant_mic": 0,
+      "energy": 0.06526335328817368
+    },
+    {
+      "start": 880.0,
+      "end": 881.0,
+      "dominant_mic": 1,
+      "energy": 0.11402880400419235
+    },
+    {
+      "start": 881.0,
+      "end": 882.0,
+      "dominant_mic": 1,
+      "energy": 0.16744498908519745
+    },
+    {
+      "start": 882.0,
+      "end": 883.0,
+      "dominant_mic": 1,
+      "energy": 0.04157479107379913
+    },
+    {
+      "start": 883.0,
+      "end": 884.0,
+      "dominant_mic": 0,
+      "energy": 0.02365415170788765
+    },
+    {
+      "start": 884.0,
+      "end": 885.0,
+      "dominant_mic": 0,
+      "energy": 0.028740020468831062
+    },
+    {
+      "start": 885.0,
+      "end": 886.0,
+      "dominant_mic": 0,
+      "energy": 0.013138207606971264
+    },
+    {
+      "start": 886.0,
+      "end": 887.0,
+      "dominant_mic": 0,
+      "energy": 0.02687169425189495
+    },
+    {
+      "start": 887.0,
+      "end": 888.0,
+      "dominant_mic": 1,
+      "energy": 0.0294268187135458
+    },
+    {
+      "start": 888.0,
+      "end": 889.0,
+      "dominant_mic": 0,
+      "energy": 0.04204735532402992
+    },
+    {
+      "start": 889.0,
+      "end": 890.0,
+      "dominant_mic": 0,
+      "energy": 0.0652209222316742
+    },
+    {
+      "start": 890.0,
+      "end": 891.0,
+      "dominant_mic": 0,
+      "energy": 0.059341419488191605
+    },
+    {
+      "start": 891.0,
+      "end": 892.0,
+      "dominant_mic": 1,
+      "energy": 0.15671676397323608
+    },
+    {
+      "start": 892.0,
+      "end": 893.0,
+      "dominant_mic": 0,
+      "energy": 0.07832180708646774
+    },
+    {
+      "start": 893.0,
+      "end": 894.0,
+      "dominant_mic": 0,
+      "energy": 0.055212222039699554
+    },
+    {
+      "start": 894.0,
+      "end": 895.0,
+      "dominant_mic": 1,
+      "energy": 0.029519475996494293
+    },
+    {
+      "start": 895.0,
+      "end": 896.0,
+      "dominant_mic": 0,
+      "energy": 0.04258332401514053
+    },
+    {
+      "start": 896.0,
+      "end": 897.0,
+      "dominant_mic": 0,
+      "energy": 0.026846999302506447
+    },
+    {
+      "start": 897.0,
+      "end": 898.0,
+      "dominant_mic": 1,
+      "energy": 0.008319366723299026
+    },
+    {
+      "start": 898.0,
+      "end": 899.0,
+      "dominant_mic": 0,
+      "energy": 0.07931514829397202
+    },
+    {
+      "start": 899.0,
+      "end": 900.0,
+      "dominant_mic": 0,
+      "energy": 0.07109928131103516
+    },
+    {
+      "start": 900.0,
+      "end": 901.0,
+      "dominant_mic": 0,
+      "energy": 0.04691571369767189
+    },
+    {
+      "start": 901.0,
+      "end": 902.0,
+      "dominant_mic": 0,
+      "energy": 0.1099993959069252
+    },
+    {
+      "start": 902.0,
+      "end": 903.0,
+      "dominant_mic": 0,
+      "energy": 0.10720577836036682
+    },
+    {
+      "start": 903.0,
+      "end": 904.0,
+      "dominant_mic": 0,
+      "energy": 0.07404816150665283
+    },
+    {
+      "start": 904.0,
+      "end": 905.0,
+      "dominant_mic": 0,
+      "energy": 0.18075662851333618
+    },
+    {
+      "start": 905.0,
+      "end": 906.0,
+      "dominant_mic": 0,
+      "energy": 0.14143110811710358
+    },
+    {
+      "start": 906.0,
+      "end": 907.0,
+      "dominant_mic": 0,
+      "energy": 0.08625508099794388
+    },
+    {
+      "start": 907.0,
+      "end": 908.0,
+      "dominant_mic": 0,
+      "energy": 0.04739467427134514
+    },
+    {
+      "start": 908.0,
+      "end": 909.0,
+      "dominant_mic": 0,
+      "energy": 0.09179235249757767
+    },
+    {
+      "start": 909.0,
+      "end": 910.0,
+      "dominant_mic": 0,
+      "energy": 0.06014399230480194
+    },
+    {
+      "start": 910.0,
+      "end": 911.0,
+      "dominant_mic": 0,
+      "energy": 0.05855359509587288
+    },
+    {
+      "start": 911.0,
+      "end": 912.0,
+      "dominant_mic": 0,
+      "energy": 0.056640625
+    },
+    {
+      "start": 912.0,
+      "end": 913.0,
+      "dominant_mic": 0,
+      "energy": 0.026891343295574188
+    },
+    {
+      "start": 913.0,
+      "end": 914.0,
+      "dominant_mic": 0,
+      "energy": 0.01296105794608593
+    },
+    {
+      "start": 914.0,
+      "end": 915.0,
+      "dominant_mic": 0,
+      "energy": 0.027125943452119827
+    },
+    {
+      "start": 915.0,
+      "end": 916.0,
+      "dominant_mic": 0,
+      "energy": 0.033780891448259354
+    },
+    {
+      "start": 916.0,
+      "end": 917.0,
+      "dominant_mic": 0,
+      "energy": 0.025861071422696114
+    },
+    {
+      "start": 917.0,
+      "end": 918.0,
+      "dominant_mic": 0,
+      "energy": 0.029843242838978767
+    },
+    {
+      "start": 918.0,
+      "end": 919.0,
+      "dominant_mic": 0,
+      "energy": 0.10040181130170822
+    },
+    {
+      "start": 919.0,
+      "end": 920.0,
+      "dominant_mic": 0,
+      "energy": 0.12841787934303284
+    },
+    {
+      "start": 920.0,
+      "end": 921.0,
+      "dominant_mic": 0,
+      "energy": 0.08489673584699631
+    },
+    {
+      "start": 921.0,
+      "end": 922.0,
+      "dominant_mic": 0,
+      "energy": 0.08073565363883972
+    },
+    {
+      "start": 922.0,
+      "end": 923.0,
+      "dominant_mic": 0,
+      "energy": 0.11735951900482178
+    },
+    {
+      "start": 923.0,
+      "end": 924.0,
+      "dominant_mic": 0,
+      "energy": 0.13454189896583557
+    },
+    {
+      "start": 924.0,
+      "end": 925.0,
+      "dominant_mic": 0,
+      "energy": 0.05948842316865921
+    },
+    {
+      "start": 925.0,
+      "end": 926.0,
+      "dominant_mic": 0,
+      "energy": 0.03221714124083519
+    },
+    {
+      "start": 926.0,
+      "end": 927.0,
+      "dominant_mic": 0,
+      "energy": 0.03985684737563133
+    },
+    {
+      "start": 927.0,
+      "end": 928.0,
+      "dominant_mic": 0,
+      "energy": 0.0220207329839468
+    },
+    {
+      "start": 928.0,
+      "end": 929.0,
+      "dominant_mic": 0,
+      "energy": 0.07613241672515869
+    },
+    {
+      "start": 929.0,
+      "end": 930.0,
+      "dominant_mic": 0,
+      "energy": 0.15331235527992249
+    },
+    {
+      "start": 930.0,
+      "end": 931.0,
+      "dominant_mic": 0,
+      "energy": 0.13548634946346283
+    },
+    {
+      "start": 931.0,
+      "end": 932.0,
+      "dominant_mic": 0,
+      "energy": 0.11319704353809357
+    },
+    {
+      "start": 932.0,
+      "end": 933.0,
+      "dominant_mic": 0,
+      "energy": 0.058346450328826904
+    },
+    {
+      "start": 933.0,
+      "end": 934.0,
+      "dominant_mic": 0,
+      "energy": 0.07508517801761627
+    },
+    {
+      "start": 934.0,
+      "end": 935.0,
+      "dominant_mic": 0,
+      "energy": 0.015667079016566277
+    },
+    {
+      "start": 935.0,
+      "end": 936.0,
+      "dominant_mic": 0,
+      "energy": 0.014578831382095814
+    },
+    {
+      "start": 936.0,
+      "end": 937.0,
+      "dominant_mic": 0,
+      "energy": 0.014348890632390976
+    },
+    {
+      "start": 937.0,
+      "end": 938.0,
+      "dominant_mic": 0,
+      "energy": 0.012865759432315826
+    },
+    {
+      "start": 938.0,
+      "end": 939.0,
+      "dominant_mic": 0,
+      "energy": 0.01264193281531334
+    },
+    {
+      "start": 939.0,
+      "end": 940.0,
+      "dominant_mic": 0,
+      "energy": 0.03373723104596138
+    },
+    {
+      "start": 940.0,
+      "end": 941.0,
+      "dominant_mic": 0,
+      "energy": 0.08349980413913727
+    },
+    {
+      "start": 941.0,
+      "end": 942.0,
+      "dominant_mic": 0,
+      "energy": 0.03641412779688835
+    },
+    {
+      "start": 942.0,
+      "end": 943.0,
+      "dominant_mic": 0,
+      "energy": 0.03758898004889488
+    },
+    {
+      "start": 943.0,
+      "end": 944.0,
+      "dominant_mic": 0,
+      "energy": 0.02289578877389431
+    },
+    {
+      "start": 944.0,
+      "end": 945.0,
+      "dominant_mic": 0,
+      "energy": 0.03938370570540428
+    },
+    {
+      "start": 945.0,
+      "end": 946.0,
+      "dominant_mic": 0,
+      "energy": 0.027595944702625275
+    },
+    {
+      "start": 946.0,
+      "end": 947.0,
+      "dominant_mic": 0,
+      "energy": 0.02925175428390503
+    },
+    {
+      "start": 947.0,
+      "end": 948.0,
+      "dominant_mic": 0,
+      "energy": 0.018322566524147987
+    },
+    {
+      "start": 948.0,
+      "end": 949.0,
+      "dominant_mic": 0,
+      "energy": 0.02820247784256935
+    },
+    {
+      "start": 949.0,
+      "end": 950.0,
+      "dominant_mic": 0,
+      "energy": 0.0048425812274217606
+    },
+    {
+      "start": 950.0,
+      "end": 951.0,
+      "dominant_mic": 0,
+      "energy": 0.01738654263317585
+    },
+    {
+      "start": 951.0,
+      "end": 952.0,
+      "dominant_mic": 0,
+      "energy": 0.0021107192151248455
+    },
+    {
+      "start": 952.0,
+      "end": 953.0,
+      "dominant_mic": 0,
+      "energy": 0.0016206613508984447
+    },
+    {
+      "start": 953.0,
+      "end": 954.0,
+      "dominant_mic": 0,
+      "energy": 0.0014111282071098685
+    },
+    {
+      "start": 954.0,
+      "end": 955.0,
+      "dominant_mic": 0,
+      "energy": 0.0020376069005578756
+    },
+    {
+      "start": 955.0,
+      "end": 956.0,
+      "dominant_mic": 0,
+      "energy": 0.048844631761312485
+    },
+    {
+      "start": 956.0,
+      "end": 957.0,
+      "dominant_mic": 0,
+      "energy": 0.043552495539188385
+    },
+    {
+      "start": 957.0,
+      "end": 958.0,
+      "dominant_mic": 0,
+      "energy": 0.020782992243766785
+    },
+    {
+      "start": 958.0,
+      "end": 959.0,
+      "dominant_mic": 0,
+      "energy": 0.041394028812646866
+    },
+    {
+      "start": 959.0,
+      "end": 960.0,
+      "dominant_mic": 0,
+      "energy": 0.022243281826376915
+    }
+  ],
+  "mic_activity": {
+    "0": 601,
+    "1": 359
+  }
+}

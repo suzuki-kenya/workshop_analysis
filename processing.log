@@ -1,0 +1,209 @@
+2025-11-01 17:24:58,010 - INFO - ============================================================
+2025-11-01 17:24:58,010 - INFO - ワークショップ音声処理を開始
+2025-11-01 17:24:58,010 - INFO - ============================================================
+2025-11-01 17:24:58,010 - INFO - 入力ファイル数: 2
+2025-11-01 17:24:58,010 - INFO - 同期補正を開始: 2ファイル
+2025-11-01 17:24:58,010 - INFO - 読み込み中: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/6.wav
+2025-11-01 17:25:09,682 - INFO - 読み込み中: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/8.wav
+2025-11-01 17:25:10,440 - WARNING - 計算されたオフセット -7.791秒が最大値を超えています。0として扱います。
+2025-11-01 17:25:10,440 - INFO - オフセット計算完了: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/8.wav = 0.000秒
+2025-11-01 17:25:10,774 - INFO - 同期済みファイル保存: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_01.wav (長さ: 3600.72秒)
+2025-11-01 17:25:11,219 - INFO - 同期済みファイル保存: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_02.wav (長さ: 3600.72秒)
+2025-11-01 17:25:11,232 - INFO - 音源分離を開始
+2025-11-01 17:25:11,232 - INFO - Fetch hyperparams.yaml: Fetching from HuggingFace Hub 'speechbrain/sepformer-wham' if not cached
+2025-11-01 17:25:11,608 - DEBUG - Fetch: Local file found, creating symlink '/Users/kenyasuzuki/.cache/huggingface/hub/models--speechbrain--sepformer-wham/snapshots/3f70635a1a640713e5af867b35de7929834bdeda/hyperparams.yaml' -> '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/speechbrain/sepformer-wham/hyperparams.yaml'
+2025-11-01 17:25:11,609 - DEBUG - Fetch: Source and destination '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/speechbrain/sepformer-wham/custom.py' are identical, returning assuming this is intended
+2025-11-01 17:25:11,782 - DEBUG - Collecting files (or symlinks) for pretraining in speechbrain/sepformer-wham.
+2025-11-01 17:25:11,782 - DEBUG - Fetch: Source and destination '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/speechbrain/sepformer-wham/masknet.ckpt' are identical, returning assuming this is intended
+2025-11-01 17:25:11,782 - DEBUG - Set local path in self.paths["masknet"] = /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/speechbrain/sepformer-wham/masknet.ckpt
+2025-11-01 17:25:11,782 - DEBUG - Fetch: Source and destination '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/speechbrain/sepformer-wham/encoder.ckpt' are identical, returning assuming this is intended
+2025-11-01 17:25:11,782 - DEBUG - Set local path in self.paths["encoder"] = /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/speechbrain/sepformer-wham/encoder.ckpt
+2025-11-01 17:25:11,782 - DEBUG - Fetch: Source and destination '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/speechbrain/sepformer-wham/decoder.ckpt' are identical, returning assuming this is intended
+2025-11-01 17:25:11,782 - DEBUG - Set local path in self.paths["decoder"] = /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/speechbrain/sepformer-wham/decoder.ckpt
+2025-11-01 17:25:11,783 - INFO - Loading pretrained files for: masknet, encoder, decoder
+2025-11-01 17:25:11,783 - DEBUG - Redirecting (loading from local path): masknet -> /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/speechbrain/sepformer-wham/masknet.ckpt
+2025-11-01 17:25:11,783 - DEBUG - Redirecting (loading from local path): encoder -> /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/speechbrain/sepformer-wham/encoder.ckpt
+2025-11-01 17:25:11,783 - DEBUG - Redirecting (loading from local path): decoder -> /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/speechbrain/sepformer-wham/decoder.ckpt
+2025-11-01 17:25:11,783 - ERROR - 音源分離モデルのロードエラー: [Errno 2] No such file or directory: '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/speechbrain/sepformer-wham/masknet.ckpt'
+2025-11-01 17:25:11,783 - INFO - 音源分離をスキップします。
+2025-11-01 17:25:11,783 - INFO - 文字起こしと話者分離を開始: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_01.wav
+2025-11-01 17:25:11,783 - INFO - WhisperXモデルをロード中（デバイス: cpu）...
+2025-11-01 17:25:47,972 - ERROR - 文字起こしエラー: [Errno 2] No such file or directory: 'ffmpeg'
+2025-11-01 17:25:48,009 - INFO - 文字起こしと話者分離を開始: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_02.wav
+2025-11-01 17:25:48,009 - INFO - WhisperXモデルをロード中（デバイス: cpu）...
+2025-11-01 17:25:51,949 - ERROR - 文字起こしエラー: [Errno 2] No such file or directory: 'ffmpeg'
+2025-11-01 17:25:51,951 - INFO - メトリクス保存: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/metrics.json
+2025-11-01 17:25:51,951 - INFO - ============================================================
+2025-11-01 17:25:51,951 - INFO - 処理完了
+2025-11-01 17:25:51,951 - INFO - ============================================================
+2025-11-01 17:30:21,708 - INFO - ============================================================
+2025-11-01 17:30:21,708 - INFO - ワークショップ音声処理を開始
+2025-11-01 17:30:21,708 - INFO - ============================================================
+2025-11-01 17:30:21,708 - INFO - 入力ファイル数: 2
+2025-11-01 17:30:21,708 - INFO - 同期補正を開始: 2ファイル
+2025-11-01 17:30:21,708 - INFO - 読み込み中: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/6.wav
+2025-11-01 17:30:23,180 - INFO - 読み込み中: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/8.wav
+2025-11-01 17:30:24,060 - INFO - オフセット計算完了: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/8.wav = 14.381秒
+2025-11-01 17:30:24,580 - INFO - 同期済みファイル保存: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_01.wav (長さ: 3608.88秒)
+2025-11-01 17:30:24,917 - INFO - 同期済みファイル保存: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_02.wav (長さ: 3608.88秒)
+2025-11-01 17:30:24,917 - INFO - 音源分離を開始
+2025-11-01 17:30:24,920 - DEBUG - Fetch: Local file found, creating symlink '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/speechbrain/sepformer-wham/hyperparams.yaml' -> '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/hyperparams.yaml'
+2025-11-01 17:30:24,920 - DEBUG - Fetch: Local file found, creating symlink '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/speechbrain/sepformer-wham/custom.py' -> '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/custom.py'
+2025-11-01 17:30:25,056 - DEBUG - Collecting files (or symlinks) for pretraining in pretrained_models/sepformer-wham.
+2025-11-01 17:30:25,057 - DEBUG - Fetch: Local file found, creating symlink '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/speechbrain/sepformer-wham/masknet.ckpt' -> '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/masknet.ckpt'
+2025-11-01 17:30:25,057 - DEBUG - Set local path in self.paths["masknet"] = /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/masknet.ckpt
+2025-11-01 17:30:25,057 - DEBUG - Fetch: Local file found, creating symlink '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/speechbrain/sepformer-wham/encoder.ckpt' -> '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/encoder.ckpt'
+2025-11-01 17:30:25,057 - DEBUG - Set local path in self.paths["encoder"] = /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/encoder.ckpt
+2025-11-01 17:30:25,057 - DEBUG - Fetch: Local file found, creating symlink '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/speechbrain/sepformer-wham/decoder.ckpt' -> '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/decoder.ckpt'
+2025-11-01 17:30:25,057 - DEBUG - Set local path in self.paths["decoder"] = /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/decoder.ckpt
+2025-11-01 17:30:25,057 - INFO - Loading pretrained files for: masknet, encoder, decoder
+2025-11-01 17:30:25,057 - DEBUG - Redirecting (loading from local path): masknet -> /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/masknet.ckpt
+2025-11-01 17:30:25,057 - DEBUG - Redirecting (loading from local path): encoder -> /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/encoder.ckpt
+2025-11-01 17:30:25,057 - DEBUG - Redirecting (loading from local path): decoder -> /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/decoder.ckpt
+2025-11-01 17:30:25,057 - ERROR - 音源分離モデルのロードエラー: [Errno 2] No such file or directory: '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/masknet.ckpt'
+2025-11-01 17:30:25,057 - ERROR - 音源分離モデルのダウンロードまたはロードに失敗しました。
+2025-11-01 17:30:25,057 - INFO - 音源分離をスキップして、同期済みファイルに対して文字起こしを実行します。
+2025-11-01 17:30:25,057 - INFO - 文字起こしと話者分離を開始: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_01.wav
+2025-11-01 17:30:25,057 - INFO - WhisperXモデルをロード中（デバイス: cpu）...
+2025-11-01 17:30:30,618 - WARNING - ffmpegが見つかりません。librosaで音声ファイルを読み込みます。
+2025-11-01 17:58:03,457 - INFO - ============================================================
+2025-11-01 17:58:03,457 - INFO - ワークショップ音声処理を開始
+2025-11-01 17:58:03,457 - INFO - ============================================================
+2025-11-01 17:58:03,457 - INFO - 入力ファイル数: 2
+2025-11-01 17:58:03,458 - INFO - 同期補正を開始: 2ファイル
+2025-11-01 17:58:03,458 - INFO - 読み込み中: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/6.wav
+2025-11-01 17:58:05,372 - INFO - 読み込み中: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/8.wav
+2025-11-01 17:58:06,235 - INFO - オフセット計算完了: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/8.wav = 14.381秒
+2025-11-01 17:58:06,793 - INFO - 同期済みファイル保存: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_01.wav (長さ: 3608.88秒)
+2025-11-01 17:58:07,165 - INFO - 同期済みファイル保存: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_02.wav (長さ: 3608.88秒)
+2025-11-01 17:58:07,165 - INFO - 音源分離を開始
+2025-11-01 17:58:07,169 - INFO - SpeechBrainモデルをダウンロード中... (デバイス: cpu)
+2025-11-01 17:58:07,169 - INFO - ※ 初回ダウンロードは数GBのデータが必要です。時間がかかる場合があります。
+2025-11-01 17:58:07,170 - INFO - Fetch hyperparams.yaml: Using symlink found at '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/hyperparams.yaml'
+2025-11-01 17:58:07,170 - INFO - Fetch custom.py: Fetching from HuggingFace Hub 'speechbrain/sepformer-wham' if not cached
+2025-11-01 17:58:07,811 - DEBUG - Collecting files (or symlinks) for pretraining in pretrained_models/sepformer-wham.
+2025-11-01 17:58:07,811 - INFO - Fetch masknet.ckpt: Using symlink found at '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/masknet.ckpt'
+2025-11-01 17:58:07,811 - DEBUG - Set local path in self.paths["masknet"] = /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/masknet.ckpt
+2025-11-01 17:58:07,811 - INFO - Fetch encoder.ckpt: Using symlink found at '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/encoder.ckpt'
+2025-11-01 17:58:07,811 - DEBUG - Set local path in self.paths["encoder"] = /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/encoder.ckpt
+2025-11-01 17:58:07,811 - INFO - Fetch decoder.ckpt: Using symlink found at '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/decoder.ckpt'
+2025-11-01 17:58:07,811 - DEBUG - Set local path in self.paths["decoder"] = /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/decoder.ckpt
+2025-11-01 17:58:07,811 - INFO - Loading pretrained files for: masknet, encoder, decoder
+2025-11-01 17:58:07,811 - DEBUG - Redirecting (loading from local path): masknet -> /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/masknet.ckpt
+2025-11-01 17:58:07,811 - DEBUG - Redirecting (loading from local path): encoder -> /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/encoder.ckpt
+2025-11-01 17:58:07,811 - DEBUG - Redirecting (loading from local path): decoder -> /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/decoder.ckpt
+2025-11-01 17:58:07,908 - INFO - ✓ SpeechBrainモデルのロードに成功しました。
+2025-11-01 17:58:07,908 - INFO - 分離中: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_01.wav
+2025-11-01 17:58:07,922 - ERROR - 音源分離エラー /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_01.wav: torchaudio_sox::load_audio_file() Expected a value of type 'str' for argument '_0' but instead found type 'PosixPath'.
+Position: 0
+Value: PosixPath('/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_01.wav')
+Declaration: torchaudio_sox::load_audio_file(str _0, int? _1, int? _2, bool? _3, bool? _4, str? _5) -> (Tensor _0, int _1)
+Cast error details: Unable to cast Python instance of type <class 'pathlib.PosixPath'> to C++ type '?' (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)
+2025-11-01 17:58:07,922 - INFO - 分離中: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_02.wav
+2025-11-01 17:58:07,923 - ERROR - 音源分離エラー /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_02.wav: torchaudio_sox::load_audio_file() Expected a value of type 'str' for argument '_0' but instead found type 'PosixPath'.
+Position: 0
+Value: PosixPath('/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_02.wav')
+Declaration: torchaudio_sox::load_audio_file(str _0, int? _1, int? _2, bool? _3, bool? _4, str? _5) -> (Tensor _0, int _1)
+Cast error details: Unable to cast Python instance of type <class 'pathlib.PosixPath'> to C++ type '?' (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)
+2025-11-01 17:58:07,923 - INFO - 音源分離完了: 0.76秒
+2025-11-01 17:58:07,924 - INFO - 文字起こしと話者分離を開始: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_01.wav
+2025-11-01 17:58:07,924 - INFO - WhisperXモデルをロード中（デバイス: cpu）...
+2025-11-01 17:58:12,873 - WARNING - ffmpegが見つかりません。librosaで音声ファイルを読み込みます。
+2025-11-03 08:00:14,525 - INFO - ============================================================
+2025-11-03 08:00:14,525 - INFO - ワークショップ音声処理を開始
+2025-11-03 08:00:14,525 - INFO - ============================================================
+2025-11-03 08:00:14,525 - INFO - 入力ファイル数: 2
+2025-11-03 08:00:14,525 - INFO - 同期補正を開始: 2ファイル
+2025-11-03 08:00:14,525 - INFO - 読み込み中: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/6.wav
+2025-11-03 08:00:15,817 - INFO - 読み込み中: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/8.wav
+2025-11-03 08:00:16,544 - INFO - オフセット計算完了: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/8.wav = 14.381秒
+2025-11-03 08:00:17,010 - INFO - 同期済みファイル保存: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_01.wav (長さ: 3608.88秒)
+2025-11-03 08:00:17,315 - INFO - 同期済みファイル保存: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_02.wav (長さ: 3608.88秒)
+2025-11-03 08:00:17,315 - INFO - 音源分離を開始
+2025-11-03 08:00:17,318 - INFO - SpeechBrainモデルをダウンロード中... (デバイス: cpu)
+2025-11-03 08:00:17,318 - INFO - ※ 初回ダウンロードは数GBのデータが必要です。時間がかかる場合があります。
+2025-11-03 08:00:17,318 - INFO - Fetch hyperparams.yaml: Using symlink found at '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/hyperparams.yaml'
+2025-11-03 08:00:17,318 - INFO - Fetch custom.py: Fetching from HuggingFace Hub 'speechbrain/sepformer-wham' if not cached
+2025-11-03 08:00:17,797 - DEBUG - Collecting files (or symlinks) for pretraining in pretrained_models/sepformer-wham.
+2025-11-03 08:00:17,797 - INFO - Fetch masknet.ckpt: Using symlink found at '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/masknet.ckpt'
+2025-11-03 08:00:17,797 - DEBUG - Set local path in self.paths["masknet"] = /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/masknet.ckpt
+2025-11-03 08:00:17,797 - INFO - Fetch encoder.ckpt: Using symlink found at '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/encoder.ckpt'
+2025-11-03 08:00:17,797 - DEBUG - Set local path in self.paths["encoder"] = /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/encoder.ckpt
+2025-11-03 08:00:17,797 - INFO - Fetch decoder.ckpt: Using symlink found at '/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/decoder.ckpt'
+2025-11-03 08:00:17,797 - DEBUG - Set local path in self.paths["decoder"] = /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/decoder.ckpt
+2025-11-03 08:00:17,797 - INFO - Loading pretrained files for: masknet, encoder, decoder
+2025-11-03 08:00:17,797 - DEBUG - Redirecting (loading from local path): masknet -> /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/masknet.ckpt
+2025-11-03 08:00:17,797 - DEBUG - Redirecting (loading from local path): encoder -> /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/encoder.ckpt
+2025-11-03 08:00:17,797 - DEBUG - Redirecting (loading from local path): decoder -> /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/pretrained_models/sepformer-wham/decoder.ckpt
+2025-11-03 08:00:17,892 - INFO - ✓ SpeechBrainモデルのロードに成功しました。
+2025-11-03 08:00:17,892 - INFO - 分離中: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_01.wav
+2025-11-03 08:00:17,898 - ERROR - 音源分離エラー /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_01.wav: torchaudio_sox::load_audio_file() Expected a value of type 'str' for argument '_0' but instead found type 'PosixPath'.
+Position: 0
+Value: PosixPath('/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_01.wav')
+Declaration: torchaudio_sox::load_audio_file(str _0, int? _1, int? _2, bool? _3, bool? _4, str? _5) -> (Tensor _0, int _1)
+Cast error details: Unable to cast Python instance of type <class 'pathlib.PosixPath'> to C++ type '?' (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)
+2025-11-03 08:00:17,898 - INFO - 分離中: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_02.wav
+2025-11-03 08:00:17,899 - ERROR - 音源分離エラー /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_02.wav: torchaudio_sox::load_audio_file() Expected a value of type 'str' for argument '_0' but instead found type 'PosixPath'.
+Position: 0
+Value: PosixPath('/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_02.wav')
+Declaration: torchaudio_sox::load_audio_file(str _0, int? _1, int? _2, bool? _3, bool? _4, str? _5) -> (Tensor _0, int _1)
+Cast error details: Unable to cast Python instance of type <class 'pathlib.PosixPath'> to C++ type '?' (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)
+2025-11-03 08:00:17,899 - INFO - 音源分離完了: 0.58秒
+2025-11-03 08:00:17,900 - INFO - 文字起こしと話者分離を開始: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_01.wav
+2025-11-03 08:00:17,900 - INFO - WhisperXモデルをロード中（デバイス: cpu）...
+2025-11-03 08:00:24,223 - WARNING - ffmpegが見つかりません。librosaで音声ファイルを読み込みます。
+2025-11-04 09:48:38,926 - INFO - ============================================================
+2025-11-04 09:48:38,927 - INFO - ワークショップ音声処理を開始
+2025-11-04 09:48:38,927 - INFO - ============================================================
+2025-11-04 09:48:38,927 - INFO - 入力ファイル数: 2
+2025-11-04 09:48:38,927 - INFO - 同期補正を開始: 2ファイル
+2025-11-04 09:48:38,927 - INFO - 読み込み中: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/6 (mp3cut.net).wav
+2025-11-04 09:48:40,057 - INFO - 読み込み中: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/8 (mp3cut.net).wav
+2025-11-04 09:48:40,315 - INFO - オフセット計算完了: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/8 (mp3cut.net).wav = 14.381秒
+2025-11-04 09:48:40,468 - INFO - 同期済みファイル保存: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_01.wav (長さ: 974.38秒)
+2025-11-04 09:48:40,561 - INFO - 同期済みファイル保存: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_02.wav (長さ: 974.38秒)
+2025-11-04 09:48:40,562 - INFO - ============================================================
+2025-11-04 09:48:40,562 - INFO - 文字起こし処理を開始: 2ファイル
+2025-11-04 09:48:40,562 - INFO - ============================================================
+2025-11-04 09:48:40,562 - INFO - [1/2] 文字起こしと話者分離を開始: recorder_01.wav
+2025-11-04 09:48:40,565 - INFO - 音声ファイルの長さ: 974.4秒 (16.2分)
+2025-11-04 09:48:40,590 - INFO - WhisperXモデルをロード中（デバイス: cpu）...
+2025-11-04 09:48:46,025 - WARNING - ffmpegが見つかりません。librosaで音声ファイルを読み込みます。
+2025-11-04 09:48:46,076 - INFO - 言語を指定して文字起こしを実行: en
+2025-11-04 09:51:39,913 - INFO - ============================================================
+2025-11-04 09:51:39,914 - INFO - ワークショップ音声処理を開始
+2025-11-04 09:51:39,914 - INFO - ============================================================
+2025-11-04 09:51:39,914 - INFO - 入力ファイル数: 2
+2025-11-04 09:51:39,914 - INFO - 同期補正を開始: 2ファイル
+2025-11-04 09:51:39,914 - INFO - 読み込み中: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/6 (mp3cut.net).wav
+2025-11-04 09:51:40,704 - INFO - 読み込み中: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/8 (mp3cut.net).wav
+2025-11-04 09:51:40,955 - INFO - オフセット計算完了: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/8 (mp3cut.net).wav = 14.381秒
+2025-11-04 09:51:41,093 - INFO - 同期済みファイル保存: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_01.wav (長さ: 974.38秒)
+2025-11-04 09:51:41,180 - INFO - 同期済みファイル保存: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_02.wav (長さ: 974.38秒)
+2025-11-04 09:51:41,180 - INFO - ============================================================
+2025-11-04 09:51:41,180 - INFO - 文字起こし処理を開始: 2ファイル
+2025-11-04 09:51:41,180 - INFO - ============================================================
+2025-11-04 09:51:41,180 - INFO - [1/2] 文字起こしと話者分離を開始: recorder_01.wav
+2025-11-04 09:51:41,181 - INFO - 音声ファイルの長さ: 974.4秒 (16.2分)
+2025-11-04 09:51:41,200 - INFO - WhisperXモデルをロード中（デバイス: cpu）...
+2025-11-04 09:51:45,275 - WARNING - ffmpegが見つかりません。librosaで音声ファイルを読み込みます。
+2025-11-04 09:51:45,324 - INFO - 長い音声ファイルのため、バッチサイズを 8 に調整しました
+2025-11-04 09:51:45,324 - INFO - 言語を指定して文字起こしを実行: en (バッチサイズ: 8)
+2025-12-28 16:38:28,840 - INFO - ============================================================
+2025-12-28 16:38:28,840 - INFO - ワークショップ音声処理を開始
+2025-12-28 16:38:28,840 - INFO - ============================================================
+2025-12-28 16:38:28,840 - INFO - 入力ファイル数: 2
+2025-12-28 16:38:28,840 - INFO - 同期補正を開始: 2ファイル
+2025-12-28 16:38:28,840 - INFO - 読み込み中: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/6 (mp3cut.net).wav
+2025-12-28 16:38:29,931 - INFO - 読み込み中: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/8 (mp3cut.net).wav
+2025-12-28 16:38:30,228 - INFO - オフセット計算完了: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/8 (mp3cut.net).wav = 14.381秒
+2025-12-28 16:38:30,393 - INFO - 同期済みファイル保存: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_01.wav (長さ: 974.38秒)
+2025-12-28 16:38:30,494 - INFO - 同期済みファイル保存: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/sync/recorder_02.wav (長さ: 974.38秒)
+2025-12-28 16:38:30,494 - INFO - ============================================================
+2025-12-28 16:38:30,494 - INFO - 文字起こし処理を開始: 2ファイル
+2025-12-28 16:38:30,495 - INFO - ============================================================
+2025-12-28 16:38:30,495 - INFO - [1/2] 文字起こしと話者分離を開始: recorder_01.wav
+2025-12-28 16:38:30,495 - INFO - 音声ファイルの長さ: 974.4秒 (16.2分)
+2025-12-28 16:38:30,523 - INFO - WhisperXモデルをロード中（デバイス: cpu）...
+2025-12-28 16:38:36,944 - INFO - 長い音声ファイルのため、バッチサイズを 8 に調整しました
+2025-12-28 16:38:36,945 - INFO - 言語を指定して文字起こしを実行: en (バッチサイズ: 8)

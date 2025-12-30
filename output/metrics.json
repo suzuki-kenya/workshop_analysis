@@ -1,0 +1,11 @@
+{
+  "sync_offsets": {
+    "/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/6.wav": 0.0,
+    "/Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/8.wav": 0.0
+  },
+  "separation_scores": {},
+  "speaker_count": 0,
+  "processing_times": {
+    "total": 53.93989682197571
+  }
+}

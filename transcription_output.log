@@ -1,0 +1,35 @@
+2025-12-28 13:34:07,303 - INFO - ============================================================
+2025-12-28 13:34:07,303 - INFO - 高度な音声分析を開始
+2025-12-28 13:34:07,303 - INFO - ============================================================
+2025-12-28 13:34:07,303 - INFO - 入力ファイル数: 2
+2025-12-28 13:34:07,303 - INFO - 同期補正を開始: 2ファイル
+2025-12-28 13:34:07,303 - INFO - 読み込み中: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/6 (mp3cut.net).wav
+2025-12-28 13:34:08,153 - INFO - 読み込み中: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/8 (mp3cut.net).wav
+2025-12-28 13:34:08,406 - INFO - オフセット計算完了: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/オリジナル音声データ/8 (mp3cut.net).wav = -15.619秒
+2025-12-28 13:34:08,490 - INFO - 同期済みファイル保存: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/analysis/synchronized/synced_mic_01.wav
+2025-12-28 13:34:08,570 - INFO - 同期済みファイル保存: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/analysis/synchronized/synced_mic_02.wav
+2025-12-28 13:34:08,570 - INFO - 話者活動分析を開始...
+2025-12-28 13:34:08,668 - INFO - 話者活動分析完了: 0.10秒
+2025-12-28 13:34:08,668 - INFO - ============================================================
+2025-12-28 13:34:08,668 - INFO - 話者活動分析結果:
+2025-12-28 13:34:08,668 - INFO - 総セグメント数: 960
+2025-12-28 13:34:08,668 - INFO - マイク 1: 601セグメント (62.6%)
+2025-12-28 13:34:08,668 - INFO - マイク 2: 359セグメント (37.4%)
+2025-12-28 13:34:08,668 - INFO - ============================================================
+2025-12-28 13:34:08,672 - INFO - 話者活動分析結果を保存: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/analysis/activity_analysis.json
+2025-12-28 13:34:08,678 - INFO - 話者活動分析結果（CSV）を保存: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/analysis/activity_analysis.csv
+2025-12-28 13:34:08,678 - INFO - 最適化された音声を生成中...
+2025-12-28 13:34:08,857 - INFO - 最適化音声保存完了: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/analysis/optimized_audio.wav (0.18秒)
+2025-12-28 13:34:08,857 - INFO - ============================================================
+2025-12-28 13:34:08,857 - INFO - 文字起こし処理を開始
+2025-12-28 13:34:08,857 - INFO - ============================================================
+2025-12-28 13:34:08,857 - INFO - 文字起こしを開始: /Users/kenyasuzuki/Desktop/4. Coding/WS音声データ分析/output/analysis/optimized_audio.wav
+2025-12-28 13:34:08,857 - INFO - 音声ファイルの長さ: 960.0秒 (16.0分)
+モデルロード:   0%|          | 0/100 [00:00<?]2025-12-28 13:34:08,883 - INFO - faster-whisperモデルをロード中（デバイス: cpu, モデル: large-v2）...
+モデルロード: 100%|██████████| 100/100 [00:06<00:00]モデルロード: 100%|██████████| 100/100 [00:06<00:00]
+2025-12-28 13:34:15,030 - INFO - faster-whisperで文字起こし実行中（言語: en）...
+文字起こし実行中:   0%|          | 0/100 [00:00<?]2025-12-28 13:34:15,195 - INFO - Processing audio with duration 16:00.000
+2025-12-28 13:34:18,155 - INFO - VAD filter removed 00:35.360 of audio
+Intel MKL WARNING: Support of Intel(R) Streaming SIMD Extensions 4.2 (Intel(R) SSE4.2) enabled only processors has been deprecated. Intel oneAPI Math Kernel Library 2025.0 will require Intel(R) Advanced Vector Extensions (Intel(R) AVX) instructions.
+/Users/kenyasuzuki/opt/anaconda3/envs/test/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

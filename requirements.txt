@@ -1,0 +1,25 @@
+# 音声処理ライブラリ
+librosa>=0.10.0
+soundfile>=0.12.1
+scipy>=1.10.0
+numpy>=1.24.0,<2.0  # NumPy 2.xはPyTorch等との互換性問題があるため制限
+
+# 深層学習フレームワーク
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# SpeechBrain (音源分離)
+speechbrain>=0.5.15
+
+# WhisperX (文字起こし・話者分離)
+whisperx>=3.1.1
+# 注意: PyAnnote Audioのインストールが必要な場合があります
+# pip install pyannote.audio
+
+# データ処理
+pandas>=2.0.0
+openpyxl>=3.1.0  # Excel出力用
+
+# 進捗表示
+tqdm>=4.65.0
+
