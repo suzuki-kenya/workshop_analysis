@@ -68,10 +68,14 @@ def save_csv(data: Dict, output_path: Path):
         
         df_data = []
         for seg in segments:
+            dominant_mic = seg.get("dominant_mic")
+            mic_info = f"Mic {dominant_mic}" if dominant_mic is not None else "UNKNOWN"
+            
             df_data.append({
                 "開始時間(秒)": seg.get("start", 0),
                 "終了時間(秒)": seg.get("end", 0),
                 "話者": seg.get("speaker", "UNKNOWN"),
+                "主要マイク": mic_info,
                 "テキスト": seg.get("text", ""),
                 "ファイル": seg.get("file", "")
             })
@@ -90,10 +94,14 @@ def save_excel(data: Dict, output_path: Path):
         
         df_data = []
         for seg in segments:
+            dominant_mic = seg.get("dominant_mic")
+            mic_info = f"Mic {dominant_mic}" if dominant_mic is not None else "UNKNOWN"
+            
             df_data.append({
                 "開始時間(秒)": seg.get("start", 0),
                 "終了時間(秒)": seg.get("end", 0),
                 "話者": seg.get("speaker", "UNKNOWN"),
+                "主要マイク": mic_info,
                 "テキスト": seg.get("text", ""),
                 "ファイル": seg.get("file", "")
             })

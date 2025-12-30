@@ -16,6 +16,9 @@ whisperx>=3.1.1
 # 注意: PyAnnote Audioのインストールが必要な場合があります
 # pip install pyannote.audio
 
+# Python版 Whisper ライブラリ
+openai-whisper>=20231117
+
 # データ処理
 pandas>=2.0.0
 openpyxl>=3.1.0  # Excel出力用

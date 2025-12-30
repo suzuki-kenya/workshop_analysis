@@ -23,8 +23,8 @@ class Config:
     separation_model_path = "speechbrain/sepformer-wham"  # SpeechBrainモデルパス
     # またはローカルのモデルパス: "pretrained_models/sepformer-wham"
     
-    # Whisper設定（whisper.cppを使用）
-    whisper_model = "large-v2"  # Whisperモデルサイズ: tiny, base, small, medium, large, large-v2
+    # Whisper設定（Python版Whisperライブラリを使用）
+    whisper_model = "base.en"  # Whisperモデルサイズ: tiny, tiny.en, base, base.en, small, small.en, medium, medium.en, large, large-v2, large-v3
     whisper_batch_size = 16  # バッチサイズ（whisper.cppでは使用されません）
     whisper_language = "en"  # 文字起こし言語: "ja"=日本語, "en"=英語, None=自動検出
     

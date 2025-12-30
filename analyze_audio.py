@@ -160,7 +160,7 @@ class AdvancedAudioProcessor:
     
     def transcribe_audio(self, audio_file: str, activity_map: Dict) -> Optional[Dict]:
         """
-        whisper.cppを使用して文字起こしを実行
+        Python版 Whisper ライブラリを使用して文字起こしを実行
         話者活動分析の結果と組み合わせて、どのマイクから発話があったかを記録
         
         Args:
@@ -182,162 +182,88 @@ class AdvancedAudioProcessor:
             audio_info = None
         
         try:
-            # whisper.cppのパスを確認
-            whisper_cpp_path = self._find_whisper_cpp()
-            if not whisper_cpp_path:
-                logger.error("whisper.cppが見つかりません。")
-                logger.error("インストール方法:")
-                logger.error("1. git clone https://github.com/ggml-org/whisper.cpp.git")
-                logger.error("2. cd whisper.cpp && make")
-                logger.error("3. config.pyでwhisper_cpp_pathを設定してください")
-                return None
-            
-            # 音声ファイルを16kHz、モノラル、16ビットPCMに変換（whisper.cpp用）
-            with tempfile.NamedTemporaryFile(suffix='.wav', delete=False) as tmp_file:
-                converted_audio = tmp_file.name
-            
+            # Python版 Whisper (openai-whisper) で文字起こしを実行
             try:
-                logger.info("音声ファイルをwhisper.cpp用に変換中...")
-                subprocess.run([
-                    'ffmpeg', '-i', audio_file,
-                    '-ar', '16000',  # サンプリングレート16kHz
-                    '-ac', '1',      # モノラル
-                    '-c:a', 'pcm_s16le',  # 16ビットPCM
-                    '-y',  # 上書き
-                    converted_audio
-                ], check=True, capture_output=True)
-                
-                # whisper.cppで文字起こし実行
-                language = getattr(self.config, 'whisper_language', None)
+                import whisper
+            except ImportError:
+                logger.error("Python版 Whisper ライブラリがインストールされていません。")
+                logger.error("次を実行してインストールしてください: pip install -U openai-whisper")
+                return None
+
+            # デバイスとモデルをキャッシュして再利用
+            if self._device is None:
+                self._device = "cuda" if torch.cuda.is_available() else "cpu"
+                logger.info(f"Whisper を使用するデバイス: {self._device}")
+
+            if self._whisper_model_cache is None:
                 model_name = self.config.whisper_model
-                
-                # whisper.cppのモデル名に変換（large-v2 -> large-v2）
-                # モデルファイルのパスを取得
-                model_path = self._get_whisper_cpp_model_path(model_name)
-                if not model_path:
-                    logger.error(f"whisper.cppモデルファイルが見つかりません: {model_name}")
-                    logger.error("モデルをダウンロードしてください: ./models/download-ggml-model.sh {model_name}")
-                    return None
-                
-                logger.info(f"whisper.cppで文字起こし実行中（モデル: {model_name}）...")
-                
-                # whisper.cppのコマンドを構築
-                # JSON出力ファイルのパスを指定
-                json_output_path = converted_audio + '.json'
-                
-                cmd = [
-                    whisper_cpp_path,
-                    '-f', converted_audio,
-                    '-m', model_path,
-                    '-oj',  # JSON形式で出力
-                    '-of', json_output_path.replace('.json', ''),  # 出力ファイル名（拡張子なし）
-                ]
-                
-                if language:
-                    # 言語コードを設定（en -> en, ja -> ja）
-                    lang_code = language if language in ['en', 'ja', 'zh', 'ko', 'de', 'es', 'ru', 'pt', 'tr', 'pl', 'ca', 'fa', 'uk', 'cs', 'hr', 'sk', 'sl', 'sr', 'ta', 'bg', 'mk', 'el', 'be', 'bs', 'sq', 'is', 'ga', 'cy', 'yi', 'he', 'ar', 'tt', 'te', 'ml', 'bn', 'kn', 'mr', 'hi', 'ur', 'ne', 'as', 'my', 'ka', 'az', 'af', 'eu', 'br', 'hy', 'ba', 'gl', 'gu', 'pa', 'am', 'ug', 'uz', 'mn', 'sw', 'co', 'mt', 'gd', 'lb', 'oc', 'ps', 'km', 'lo', 'bo', 'dz', 'jv', 'su', 'yo', 'mg', 'ny', 'sn', 'zu', 'xh', 'st', 'tn', 've', 'ts', 'ss', 'nr', 'nso', 'zu', 'xh', 'st', 'tn', 've', 'ts', 'ss', 'nr', 'nso'] else 'auto'
-                    cmd.extend(['-l', lang_code])
-                
-                # 文字起こし実行
-                logger.info(f"whisper.cppコマンド実行: {' '.join(cmd)}")
-                with tqdm(total=100, desc="文字起こし実行中", 
-                         bar_format='{l_bar}{bar}| {n_fmt}/{total_fmt} [{elapsed}<{remaining}]') as pbar:
-                    result = subprocess.run(
-                        cmd,
-                        capture_output=True,
-                        text=True,
-                        check=True
-                    )
-                    pbar.update(100)
-                
-                # JSON出力をパース
-                if not Path(json_output_path).exists():
-                    logger.error(f"whisper.cppの出力ファイルが見つかりません: {json_output_path}")
-                    logger.error(f"標準出力: {result.stdout}")
-                    logger.error(f"標準エラー: {result.stderr}")
-                    return None
-                
-                with open(json_output_path, 'r', encoding='utf-8') as f:
-                    whisper_result = json.load(f)
-                
-                # whisper.cppの出力形式をWhisperX形式に変換
-                # whisper.cppのJSON形式は複数の可能性があるため、柔軟に対応
-                segments = []
-                
-                # 形式1: transcription配列がある場合
-                if 'transcription' in whisper_result:
-                    for item in whisper_result['transcription']:
-                        timestamps = item.get('timestamps', {})
-                        segments.append({
-                            'start': float(timestamps.get('from', timestamps.get('start', 0))),
-                            'end': float(timestamps.get('to', timestamps.get('end', 0))),
-                            'text': item.get('text', '').strip()
-                        })
-                # 形式2: segments配列がある場合
-                elif 'segments' in whisper_result:
-                    for item in whisper_result['segments']:
-                        segments.append({
-                            'start': float(item.get('start', 0)),
-                            'end': float(item.get('end', 0)),
-                            'text': item.get('text', '').strip()
-                        })
-                # 形式3: 直接配列の場合
-                elif isinstance(whisper_result, list):
-                    for item in whisper_result:
-                        segments.append({
-                            'start': float(item.get('start', item.get('from', 0))),
-                            'end': float(item.get('end', item.get('to', 0))),
-                            'text': item.get('text', '').strip()
-                        })
-                else:
-                    logger.warning(f"未知のwhisper.cpp出力形式: {type(whisper_result)}")
-                    logger.warning(f"出力内容: {json.dumps(whisper_result, indent=2, ensure_ascii=False)[:500]}")
-                
-                # 話者活動分析の結果と組み合わせて、各セグメントの主要マイクを追加
-                segments_with_mic = []
-                for segment in segments:
-                    seg_start = segment.get('start', 0)
-                    seg_end = segment.get('end', 0)
-                    
-                    # 該当する時間区間の主要マイクを検索
-                    dominant_mic = None
-                    for activity_seg in activity_map.get('segments', []):
-                        if activity_seg['start'] <= seg_start < activity_seg['end']:
-                            dominant_mic = activity_seg['dominant_mic'] + 1  # 1ベースのインデックス
-                            break
-                    
-                    segment_with_mic = {
-                        'start': seg_start,
-                        'end': seg_end,
-                        'text': segment.get('text', ''),
-                        'speaker': 'UNKNOWN',  # whisper.cppは話者分離機能なし
-                        'dominant_mic': dominant_mic
-                    }
-                    segments_with_mic.append(segment_with_mic)
-                
-                result_with_mic = {
-                    'language': language or 'auto',
-                    'segments': segments_with_mic
-                }
-                
-                elapsed_time = time.time() - start_time
-                num_segments = len(segments_with_mic)
-                logger.info(f"✓ 文字起こし完了: {elapsed_time:.2f}秒、セグメント数: {num_segments}")
-                
-                return result_with_mic
-                
-            finally:
-                # 一時ファイルを削除
-                try:
-                    Path(converted_audio).unlink(missing_ok=True)
-                    Path(converted_audio + '.json').unlink(missing_ok=True)
-                except:
-                    pass
+                logger.info(f"Whisper モデルを読み込み中: {model_name}")
+                self._whisper_model_cache = whisper.load_model(model_name, device=self._device)
+
+            language = getattr(self.config, "whisper_language", None)
+
+            # librosaで音声ファイルを読み込んでnumpy配列として渡す（ffmpeg依存を回避）
+            logger.info("音声ファイルを読み込み中...")
+            audio_array, sr = librosa.load(audio_file, sr=16000, mono=True)
             
-        except subprocess.CalledProcessError as e:
-            logger.error(f"✗ whisper.cpp実行エラー: {e}")
-            logger.error(f"標準エラー出力: {e.stderr}")
-            return None
+            logger.info("Whisper で文字起こし実行中...")
+            with tqdm(total=100, desc="文字起こし実行中",
+                     bar_format='{l_bar}{bar}| {n_fmt}/{total_fmt} [{elapsed}<{remaining}]') as pbar:
+                result = self._whisper_model_cache.transcribe(
+                    audio_array,
+                    language=language,
+                    fp16=(self._device == "cuda"),
+                )
+                pbar.update(100)
+
+            # Whisper の出力（segments）を共通形式に変換
+            segments = []
+            for item in result.get("segments", []):
+                segments.append({
+                    "start": float(item.get("start", 0)),
+                    "end": float(item.get("end", 0)),
+                    "text": item.get("text", "").strip(),
+                })
+            
+            # 話者活動分析の結果と組み合わせて、各セグメントの主要マイクを追加
+            segments_with_mic = []
+            for segment in segments:
+                seg_start = segment.get('start', 0)
+                seg_end = segment.get('end', 0)
+                
+                # 該当する時間区間の主要マイクを検索
+                dominant_mic = None
+                for activity_seg in activity_map.get('segments', []):
+                    if activity_seg['start'] <= seg_start < activity_seg['end']:
+                        dominant_mic = activity_seg['dominant_mic'] + 1  # 1ベースのインデックス
+                        break
+                
+                # dominant_micに基づいて話者名を設定
+                if dominant_mic is not None:
+                    speaker_name = f"Speaker {dominant_mic} (Mic {dominant_mic})"
+                else:
+                    speaker_name = "UNKNOWN"
+                
+                segment_with_mic = {
+                    'start': seg_start,
+                    'end': seg_end,
+                    'text': segment.get('text', ''),
+                    'speaker': speaker_name,
+                    'dominant_mic': dominant_mic
+                }
+                segments_with_mic.append(segment_with_mic)
+            
+            result_with_mic = {
+                'language': language or result.get("language", "auto"),
+                'segments': segments_with_mic
+            }
+            
+            elapsed_time = time.time() - start_time
+            num_segments = len(segments_with_mic)
+            logger.info(f"✓ 文字起こし完了: {elapsed_time:.2f}秒、セグメント数: {num_segments}")
+            
+            return result_with_mic
+            
         except Exception as e:
             logger.error(f"✗ 文字起こしエラー: {e}")
             import traceback
